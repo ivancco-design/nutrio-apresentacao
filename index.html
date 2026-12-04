@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--olive:#717552;--sand:#D1B493;--ivory:#F3E6D3;--taupe:#866553;--ink:#1d1d17;--ease:cubic-bezier(.2,.7,.1,1)}
+:root{--olive:#717552;--sand:#D1B493;--ivory:#F3E6D3;--taupe:#866553;--ink:#231F20;--ease:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:300 clamp(15px,1.15vw,18px)/1.7 Jost,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--ivory);overflow-x:hidden}
@@ -65,6 +65,8 @@ section{position:relative}
 .hint{display:flex;align-items:center;gap:14px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
 .hint:after{content:"";width:1px;height:46px;background:currentColor;animation:drop 2s ease-in-out infinite;transform-origin:top}
 @keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.ilogo{width:clamp(130px,15vw,210px);height:auto;margin:-10px -10px 0 0}
 /* welcome */
 .welcome{padding:clamp(90px,14vw,200px) 0;background:var(--ivory)}
 .welcome h2{font-size:clamp(38px,6.4vw,92px);line-height:1.05;margin-bottom:34px}
@@ -111,6 +113,7 @@ section{position:relative}
 .cores .intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
 /* tipo */
 .tipo{padding:clamp(80px,12vw,180px) 0;background:var(--sand)}
+.tipo-img{width:100%;height:auto;border-radius:28px;margin-top:6vw;display:block}
 .tipo .spec{font:300 clamp(60px,15vw,230px)/1 Jost;letter-spacing:.18em;color:var(--olive);margin:6vw 0 0;white-space:nowrap}
 .tipo .spec-s{font:300 clamp(18px,2vw,28px) Jost;letter-spacing:.4em;color:var(--olive);margin-top:14px}
 .tipo .cols{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:40px}
@@ -120,26 +123,27 @@ section{position:relative}
 .attr li{font:italic 300 clamp(22px,3vw,40px) 'Cormorant Garamond',serif;padding:18px 40px;border:1px solid rgba(243,230,211,.5);border-radius:99px;transition:.5s var(--ease)}
 .attr li:hover{background:var(--ivory);color:var(--olive)}
 /* photos */
-.full{height:min(100svh,880px);overflow:hidden;position:relative}
-.full img{width:100%;height:120%;object-fit:cover;will-change:transform}
-.shots{padding:clamp(60px,8vw,120px) 0;background:var(--ivory)}
+.full{background:#fff}
+.full img{width:min(1500px,100%);height:auto;margin:0 auto}
+.shots{padding:clamp(60px,8vw,120px) 0;background:#fff}
+.shots .wrap{margin-bottom:30px}
 .shots h2{font-size:clamp(40px,6vw,88px);line-height:1;margin:14px 0 40px}
-.shot{margin:0 auto clamp(26px,4vw,60px);width:min(1280px,92vw)}
-.frame{overflow:hidden;border-radius:28px;aspect-ratio:992/595;background:#e6d9c6}
-.frame img{width:100%;height:112%;object-fit:cover;will-change:transform}
-figcaption{display:flex;gap:18px;align-items:baseline;margin-top:14px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.65}
+.shot{margin:0 auto clamp(14px,2vw,28px);width:min(1500px,100%)}
+.frame{background:#fff}
+.frame img{width:100%;height:auto}
+figcaption{padding:0 4vw;display:flex;gap:18px;align-items:baseline;margin-top:14px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.65}
 figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing:0}
 .vars{padding:clamp(60px,8vw,120px) 0;background:#fff}
 .vars img,.vars object{width:min(1280px,92vw);margin:40px auto 0;display:block}
 /* fim */
 .end{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,5vw,64px);background:var(--ink);color:var(--ivory)}
-.end h2{font-size:clamp(34px,6vw,86px);line-height:1.1;margin-top:20vh;max-width:18ch}
+.end h2{font-size:clamp(34px,6vw,86px);line-height:1.1;margin-top:8vh;max-width:18ch}
 .end .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 @media(max-width:800px){
  .stick{grid-template-columns:1fr;align-content:center;gap:0;padding:0 7vw}.build-sym{width:62%;max-height:36svh}.steps{height:230px}
  .text .grid2,.cores .intro,.tipo .cols{grid-template-columns:1fr}
  .swatches{grid-template-columns:repeat(2,1fr)}.sw .chip{height:40vw}
- .frame{border-radius:18px}
+ 
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
 </style>
@@ -160,7 +164,7 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 <button id="snd" aria-label="Ligar ou desligar a trilha sonora"><i></i><i></i><i></i><i></i></button>
 
 <section class="hero" id="abertura">
-  <div class="cap">Projeto de identidade visual</div>
+  <div class="top"><div class="cap">Projeto de identidade visual</div><img class="ilogo" src="logo-ivancco.png" alt="Ivancco Design"></div>
   <h2 class="serif" data-r>Clínica Nutrio</h2>
   <div class="row"><div class="cap">Ivancco Design</div><div class="hint">Role para continuar</div></div>
 </section>
@@ -232,8 +236,7 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
   <div class="wrap">
     <div class="cap" data-r>Tipografia</div>
     <h2 class="serif" data-r>Letras caixa alta, sem serifa.</h2>
-    <div class="spec" data-r>NUTRIO</div>
-    <div class="spec-s" data-r>CLÍNICA</div>
+    <img class="tipo-img" data-r src="tipografia.png" alt="Letras originais do nome Nutrio" loading="lazy">
     <div class="cols">
       <p data-r>O nome é composto em letras caixa alta, sem serifa, com desenho limpo e espaçamento generoso, unissex.</p>
       <p data-r style="--d:120ms">A leitura é fácil em qualquer distância e a aplicação funciona do bordado no jaleco até a fachada, passando pelo perfil do Instagram. É uma tipografia que respira, firme e ao mesmo tempo leve, como o processo que a Nutrio propõe.</p>
@@ -249,21 +252,21 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
   </div>
 </section>
 
-<section class="full" aria-hidden="true"><img data-par src="img/p07.jpg" alt=""></section>
+<section class="full" aria-hidden="true"><img src="img/p07.jpg" alt="" decoding="async"></section>
 
 <section class="dark say" id="agora"><p class="serif" data-r>A partir de agora quem fala com você é a sua marca.</p></section>
 
 <section class="shots" id="marca">
   <div class="wrap"><div class="cap" data-r>O logotipo</div><h2 class="serif" data-r>O símbolo e suas versões.</h2></div>
-  <figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p09.jpg" alt="O símbolo em material"></div><figcaption><span>01</span>O símbolo em material</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p10.jpg" alt="Versão principal"></div><figcaption><span>02</span>Versão principal</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p11.jpg" alt="Fundo Olive"></div><figcaption><span>03</span>Fundo Olive</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p12.jpg" alt="Fundo Sand"></div><figcaption><span>04</span>Fundo Sand</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p13.jpg" alt="Símbolo sobre Olive"></div><figcaption><span>05</span>Símbolo sobre Olive</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p14.jpg" alt="Símbolo sobre Sand"></div><figcaption><span>06</span>Símbolo sobre Sand</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p15.jpg" alt="Símbolo sobre branco"></div><figcaption><span>07</span>Símbolo sobre branco</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p16.jpg" alt="Malha de construção"></div><figcaption><span>08</span>Malha de construção</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p17.jpg" alt="A folha que nasce"></div><figcaption><span>09</span>A folha que nasce</figcaption></figure>
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p09.jpg" alt="O símbolo em material"></div><figcaption><span>01</span>O símbolo em material</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p10.jpg" alt="Versão principal"></div><figcaption><span>02</span>Versão principal</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p11.jpg" alt="Fundo Olive"></div><figcaption><span>03</span>Fundo Olive</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p12.jpg" alt="Fundo Sand"></div><figcaption><span>04</span>Fundo Sand</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p13.jpg" alt="Símbolo sobre Olive"></div><figcaption><span>05</span>Símbolo sobre Olive</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p14.jpg" alt="Símbolo sobre Sand"></div><figcaption><span>06</span>Símbolo sobre Sand</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p15.jpg" alt="Símbolo sobre branco"></div><figcaption><span>07</span>Símbolo sobre branco</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p16.jpg" alt="Malha de construção"></div><figcaption><span>08</span>Malha de construção</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p17.jpg" alt="A folha que nasce"></div><figcaption><span>09</span>A folha que nasce</figcaption></figure>
 
 </section>
 
@@ -274,38 +277,38 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 
 <section class="shots" id="aplicacoes">
   <div class="wrap"><div class="cap" data-r>Aplicações</div><h2 class="serif" data-r>A marca no mundo real.</h2></div>
-  <figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p20.jpg" alt="Aplicação 1"></div><figcaption><span>01</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p21.jpg" alt="Aplicação 2"></div><figcaption><span>02</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p22.jpg" alt="Aplicação 3"></div><figcaption><span>03</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p23.jpg" alt="Aplicação 4"></div><figcaption><span>04</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p24.jpg" alt="Aplicação 5"></div><figcaption><span>05</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p25.jpg" alt="Aplicação 6"></div><figcaption><span>06</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p26.jpg" alt="Aplicação 7"></div><figcaption><span>07</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p27.jpg" alt="Aplicação 8"></div><figcaption><span>08</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p28.jpg" alt="Aplicação 9"></div><figcaption><span>09</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p29.jpg" alt="Aplicação 10"></div><figcaption><span>10</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p30.jpg" alt="Aplicação 11"></div><figcaption><span>11</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p31.jpg" alt="Aplicação 12"></div><figcaption><span>12</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p32.jpg" alt="Aplicação 13"></div><figcaption><span>13</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p33.jpg" alt="Aplicação 14"></div><figcaption><span>14</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p34.jpg" alt="Aplicação 15"></div><figcaption><span>15</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p35.jpg" alt="Aplicação 16"></div><figcaption><span>16</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p36.jpg" alt="Aplicação 17"></div><figcaption><span>17</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p37.jpg" alt="Aplicação 18"></div><figcaption><span>18</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p38.jpg" alt="Aplicação 19"></div><figcaption><span>19</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p39.jpg" alt="Aplicação 20"></div><figcaption><span>20</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p40.jpg" alt="Aplicação 21"></div><figcaption><span>21</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p41.jpg" alt="Aplicação 22"></div><figcaption><span>22</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p42.jpg" alt="Aplicação 23"></div><figcaption><span>23</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p43.jpg" alt="Aplicação 24"></div><figcaption><span>24</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p44.jpg" alt="Aplicação 25"></div><figcaption><span>25</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p45.jpg" alt="Aplicação 26"></div><figcaption><span>26</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p46.jpg" alt="Aplicação 27"></div><figcaption><span>27</span>Aplicação</figcaption></figure>
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p20.jpg" alt="Aplicação 1"></div><figcaption><span>01</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p21.jpg" alt="Aplicação 2"></div><figcaption><span>02</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p22.jpg" alt="Aplicação 3"></div><figcaption><span>03</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p23.jpg" alt="Aplicação 4"></div><figcaption><span>04</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p24.jpg" alt="Aplicação 5"></div><figcaption><span>05</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p25.jpg" alt="Aplicação 6"></div><figcaption><span>06</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p26.jpg" alt="Aplicação 7"></div><figcaption><span>07</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p27.jpg" alt="Aplicação 8"></div><figcaption><span>08</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p28.jpg" alt="Aplicação 9"></div><figcaption><span>09</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p29.jpg" alt="Aplicação 10"></div><figcaption><span>10</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p30.jpg" alt="Aplicação 11"></div><figcaption><span>11</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p31.jpg" alt="Aplicação 12"></div><figcaption><span>12</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p32.jpg" alt="Aplicação 13"></div><figcaption><span>13</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p33.jpg" alt="Aplicação 14"></div><figcaption><span>14</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p34.jpg" alt="Aplicação 15"></div><figcaption><span>15</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p35.jpg" alt="Aplicação 16"></div><figcaption><span>16</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p36.jpg" alt="Aplicação 17"></div><figcaption><span>17</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p37.jpg" alt="Aplicação 18"></div><figcaption><span>18</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p38.jpg" alt="Aplicação 19"></div><figcaption><span>19</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p39.jpg" alt="Aplicação 20"></div><figcaption><span>20</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p40.jpg" alt="Aplicação 21"></div><figcaption><span>21</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p41.jpg" alt="Aplicação 22"></div><figcaption><span>22</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p42.jpg" alt="Aplicação 23"></div><figcaption><span>23</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p43.jpg" alt="Aplicação 24"></div><figcaption><span>24</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p44.jpg" alt="Aplicação 25"></div><figcaption><span>25</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p45.jpg" alt="Aplicação 26"></div><figcaption><span>26</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="img/p46.jpg" alt="Aplicação 27"></div><figcaption><span>27</span>Aplicação</figcaption></figure>
 
 </section>
 
 <section class="end" id="fim">
-  <div class="cap">Obrigado</div>
+  <div class="top"><div class="cap">Obrigado</div><img class="ilogo" src="logo-ivancco.png" alt="Ivancco Design"></div>
   <h2 class="serif" data-r>Aguardo seu feedback para dar continuidade à criação do restante da identidade visual.</h2>
   <div class="row"><span>Ivancco Design</span><span>49 98812 7373</span><a href="https://www.ivancco.com.br" target="_blank" rel="noopener">www.ivancco.com.br</a></div>
 </section>
