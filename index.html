@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clínica Nutrio · Identidade visual</title>
+<meta name="description" content="Apresentação da identidade visual da Clínica Nutrio.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#717552">
+<meta property="og:title" content="Clínica Nutrio · Identidade visual">
+<meta property="og:image" content="img/p17.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#717552;--sand:#D1B493;--ivory:#F3E6D3;--taupe:#866553;--ink:#1d1d17;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:300 clamp(15px,1.15vw,18px)/1.7 Jost,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--ivory);overflow-x:hidden}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:300}
+.cap{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+section{position:relative}
+.wrap{width:min(1120px,88vw);margin:0 auto}
+/* reveal */
+[data-r]{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0ms)}
+[data-r].in{opacity:1;transform:none}
+.shot[data-r]{transform:translateY(60px) scale(.97)}
+.shot[data-r].in{transform:none}
+/* gate */
+#gate{position:fixed;inset:0;z-index:100;background:var(--olive);color:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity 1.4s var(--ease),visibility 1.4s,transform 1.4s var(--ease)}
+#gate.out{opacity:0;visibility:hidden;transform:scale(1.04)}
+.gate-sym{width:min(190px,42vw);height:auto;margin-bottom:34px;overflow:visible}
+.sym .leaf,.sym .nn{fill:var(--sand)}
+.sym .gl,.sym .gc{fill:none;stroke:rgba(243,230,211,.55);stroke-width:.35;stroke-dasharray:1.5 .9}
+.gate-sym .grid{opacity:.0}
+.gate-sym .leaf{transform-box:fill-box;transform-origin:100% 100%;animation:leaf 1.6s .5s var(--ease) both}
+.gate-sym .nn{animation:nrise 1.4s .15s var(--ease) both}
+.gate-sym .grid{animation:gridin 3s .9s ease both}
+@keyframes leaf{from{opacity:0;transform:scale(.2) rotate(-25deg)}to{opacity:1;transform:none}}
+@keyframes nrise{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes gridin{0%{opacity:0}40%{opacity:1}100%{opacity:.55}}
+#gate .cap{opacity:.75;animation:fade 1.4s 1.2s both}
+#gate h1{font-size:clamp(34px,6vw,76px);line-height:1.05;margin:14px 0 6px;animation:fade 1.4s 1.5s both}
+#gate .yr{opacity:.7;animation:fade 1.4s 1.7s both}
+.btn{margin-top:42px;appearance:none;border:1px solid rgba(243,230,211,.7);background:transparent;color:var(--ivory);font:400 .72rem/1 Jost;letter-spacing:.3em;text-transform:uppercase;padding:20px 34px;border-radius:99px;cursor:pointer;transition:.5s var(--ease);animation:fade 1.4s 2s both}
+.btn:hover{background:var(--ivory);color:var(--olive)}
+.skip{margin-top:20px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;opacity:.6;text-decoration:none;animation:fade 1.4s 2.3s both}
+.skip:hover{opacity:1}
+.note{margin-top:10px;font-size:.78rem;opacity:.65;animation:fade 1.4s 2s both}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:var(--o,1);transform:none}}
+/* sound toggle */
+#snd{position:fixed;right:22px;bottom:22px;z-index:90;width:48px;height:48px;border-radius:50%;border:1px solid rgba(113,117,82,.5);background:rgba(243,230,211,.85);backdrop-filter:blur(8px);display:flex;gap:3px;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:.6s}
+#snd.on{opacity:1;pointer-events:auto}
+#snd i{width:2px;height:14px;background:var(--olive);transform-origin:center;animation:eq 1s ease-in-out infinite}
+#snd i:nth-child(2){animation-delay:.2s}#snd i:nth-child(3){animation-delay:.4s}#snd i:nth-child(4){animation-delay:.1s}
+#snd.mute i{animation:none;transform:scaleY(.2)}
+@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+#bar{position:fixed;left:0;top:0;height:2px;width:0;background:var(--olive);z-index:80}
+/* hero */
+.hero{min-height:100svh;background:var(--ink);color:var(--ivory);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,5vw,64px)}
+.hero h2{font-size:clamp(40px,8vw,120px);line-height:.98;max-width:12ch}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.hint{display:flex;align-items:center;gap:14px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
+.hint:after{content:"";width:1px;height:46px;background:currentColor;animation:drop 2s ease-in-out infinite;transform-origin:top}
+@keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+/* welcome */
+.welcome{padding:clamp(90px,14vw,200px) 0;background:var(--ivory)}
+.welcome h2{font-size:clamp(38px,6.4vw,92px);line-height:1.05;margin-bottom:34px}
+.welcome p{max-width:46ch;opacity:.85}
+.dark{background:var(--ink);color:var(--ivory)}
+.say{min-height:70svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 6vw}
+.say p{font-size:clamp(26px,4vw,56px);line-height:1.25;max-width:22ch}
+/* build */
+.build{height:420svh;background:var(--olive);color:var(--ivory)}
+.stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 6vw}
+.build-sym{width:min(520px,80%);height:auto;margin:auto;overflow:visible}
+.build-sym .grid{opacity:1}
+.build-sym .gl{stroke-dasharray:var(--len) var(--len);stroke-dashoffset:calc(var(--len) * (1 - var(--g,0)))}
+.build-sym .gc{stroke-dasharray:180 180;stroke-dashoffset:calc(180 * (1 - var(--c,0)))}
+.build-sym .nn{opacity:var(--n,0)}
+.build-sym .leaf{opacity:var(--l,0);transform-box:fill-box;transform-origin:100% 100%;transform:scale(calc(.3 + .7 * var(--l,0))) rotate(calc(-20deg * (1 - var(--l,0))))}
+.steps{position:relative;height:260px}
+.steps div{position:absolute;inset:0;opacity:0;transform:translateY(20px);transition:.9s var(--ease)}
+.steps div.on{opacity:1;transform:none}
+.steps h3{font-size:clamp(34px,4.6vw,64px);line-height:1.05;margin:12px 0 18px}
+.steps p{max-width:34ch;opacity:.85}
+.dots{display:flex;gap:10px;margin-top:30px}.dots i{width:28px;height:1px;background:rgba(243,230,211,.35);transition:.6s}.dots i.on{background:var(--ivory);width:56px}
+/* texto */
+.text{padding:clamp(80px,12vw,180px) 0}
+.text .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px)}
+.text h3{font-size:clamp(30px,3.6vw,52px);line-height:1.1;margin-bottom:22px}
+.text p+p{margin-top:1.1em}
+.text .col>*+h3{margin-top:2em}
+.big{font-size:clamp(34px,5.4vw,78px);line-height:1.1;margin:8vw 0 0;max-width:20ch}
+/* cores */
+.cores{padding:clamp(80px,12vw,180px) 0;background:var(--ivory)}
+.cores h2,.tipo h2,.attr h2{font-size:clamp(40px,6vw,88px);line-height:1;margin:14px 0 26px}
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px}
+.sw .chip{height:min(46vw,380px);border-radius:26px;background:var(--c);display:flex;align-items:center;justify-content:center;color:var(--t);transition:transform .8s var(--ease);box-shadow:inset 0 0 0 1px rgba(113,117,82,.16)}
+.sw:hover .chip{transform:translateY(-8px)}
+.sw .chip b{font:400 .7rem Jost;letter-spacing:.4em;writing-mode:vertical-rl}
+.sw.gold .chip{background:linear-gradient(135deg,#E3C59A,#D0A876 35%,#B58653 65%,#8F5D2F);color:#FFF7EA}
+.sw p{font-size:.72rem;line-height:1.6;margin-top:14px;opacity:.85}
+.sw strong{display:block;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:4px}
+.sw em{display:block;margin-top:8px;font-style:normal;opacity:.7}
+.prop{display:flex;height:34px;border-radius:99px;overflow:hidden;margin-top:60px;border:1px solid rgba(113,117,82,.25)}
+.prop i{display:block;font:400 .65rem/34px Jost;padding-left:12px;transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease)}
+.prop.in i{transform:none}
+.cores .intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+/* tipo */
+.tipo{padding:clamp(80px,12vw,180px) 0;background:var(--sand)}
+.tipo .spec{font:300 clamp(60px,15vw,230px)/1 Jost;letter-spacing:.18em;color:var(--olive);margin:6vw 0 0;white-space:nowrap}
+.tipo .spec-s{font:300 clamp(18px,2vw,28px) Jost;letter-spacing:.4em;color:var(--olive);margin-top:14px}
+.tipo .cols{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:40px}
+/* attr */
+.attr{padding:clamp(80px,12vw,180px) 0;background:var(--olive);color:var(--ivory);text-align:center}
+.attr ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:900px;margin:56px auto 0}
+.attr li{font:italic 300 clamp(22px,3vw,40px) 'Cormorant Garamond',serif;padding:18px 40px;border:1px solid rgba(243,230,211,.5);border-radius:99px;transition:.5s var(--ease)}
+.attr li:hover{background:var(--ivory);color:var(--olive)}
+/* photos */
+.full{height:min(100svh,880px);overflow:hidden;position:relative}
+.full img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.shots{padding:clamp(60px,8vw,120px) 0;background:var(--ivory)}
+.shots h2{font-size:clamp(40px,6vw,88px);line-height:1;margin:14px 0 40px}
+.shot{margin:0 auto clamp(26px,4vw,60px);width:min(1280px,92vw)}
+.frame{overflow:hidden;border-radius:28px;aspect-ratio:992/595;background:#e6d9c6}
+.frame img{width:100%;height:112%;object-fit:cover;will-change:transform}
+figcaption{display:flex;gap:18px;align-items:baseline;margin-top:14px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.65}
+figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing:0}
+.vars{padding:clamp(60px,8vw,120px) 0;background:#fff}
+.vars img,.vars object{width:min(1280px,92vw);margin:40px auto 0;display:block}
+/* fim */
+.end{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,5vw,64px);background:var(--ink);color:var(--ivory)}
+.end h2{font-size:clamp(34px,6vw,86px);line-height:1.1;margin-top:20vh;max-width:18ch}
+.end .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+@media(max-width:800px){
+ .stick{grid-template-columns:1fr;align-content:center;gap:0;padding:0 7vw}.build-sym{width:62%;max-height:36svh}.steps{height:230px}
+ .text .grid2,.cores .intro,.tipo .cols{grid-template-columns:1fr}
+ .swatches{grid-template-columns:repeat(2,1fr)}.sw .chip{height:40vw}
+ .frame{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
+</style>
+</head>
+<body class="lock">
+<div id="bar"></div>
+
+<div id="gate">
+  <svg class="sym gate-sym" viewBox="228 -482 140 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="scale(1 -1)"><g class="grid"><line class="gl" x1="235" y1="465.2745" x2="360" y2="465.2745"/><line class="gl" x1="235" y1="453.5385" x2="360" y2="453.5385"/><line class="gl" x1="235" y1="438.1903" x2="360" y2="438.1903"/><line class="gl" x1="235" y1="426.7729" x2="360" y2="426.7729"/><line class="gl" x1="235" y1="410.9343" x2="360" y2="410.9343"/><line class="gl" x1="235" y1="394.9245" x2="360" y2="394.9245"/><line class="gl" x1="235" y1="376.5852" x2="360" y2="376.5852"/><line class="gl" x1="247.0093" y1="364" x2="247.0093" y2="477"/><line class="gl" x1="263.6362" y1="364" x2="263.6362" y2="477"/><line class="gl" x1="274.0938" y1="364" x2="274.0938" y2="477"/><line class="gl" x1="290.3187" y1="364" x2="290.3187" y2="477"/><line class="gl" x1="305.229" y1="364" x2="305.229" y2="477"/><line class="gl" x1="321.1798" y1="364" x2="321.1798" y2="477"/><line class="gl" x1="347.862" y1="364" x2="347.862" y2="477"/><line class="gl" x1="235" y1="371.3643" x2="340.6357" y2="477"/><line class="gl" x1="239.16329999999994" y1="477" x2="360" y2="356.16329999999994"/><circle class="gc" cx="263.1932" cy="438.1903" r="27.0842"/><circle class="gc" cx="274.0938" cy="453.8574" r="27.0842"/></g><path class="leaf" d="M247.0093 453.8574 L247.0093 465.2745 L263.1932 465.2745 C278.0889 465.2745 290.2774 453.0861 290.2774 438.1903 L290.2774 426.7729 L274.0938 426.7729 C259.1977 426.7729 247.0093 438.9619 247.0093 453.8574 Z"/><path class="nn" fill-rule="evenodd" d="M315.8487 452.2133 C334.1747 447.6580 347.8620 431.0192 347.8620 411.3360 L347.8620 376.5852 L321.1798 376.5852 L321.1798 411.3354 C321.1798 419.8218 314.2358 426.7658 305.7494 426.7658 L290.4018 426.7658 Z M290.3187 426.6828 L290.3187 376.5852 L263.6362 376.5852 L263.6362 400.0005 Z"/></g></svg>
+  <div class="cap">Identidade visual · 2026</div>
+  <h1 class="serif">Clínica Nutrio</h1>
+  <div class="yr cap" style="font-size:.66rem">Com trilha sonora</div>
+  <button class="btn" id="start">Iniciar a apresentação</button>
+  <a class="skip" href="#conceito" id="skip">Pular a abertura</a>
+  <p class="note">Ative o som do aparelho para uma melhor experiência.</p>
+</div>
+
+<button id="snd" aria-label="Ligar ou desligar a trilha sonora"><i></i><i></i><i></i><i></i></button>
+
+<section class="hero" id="abertura">
+  <div class="cap">Projeto de identidade visual</div>
+  <h2 class="serif" data-r>Clínica Nutrio</h2>
+  <div class="row"><div class="cap">Ivancco Design</div><div class="hint">Role para continuar</div></div>
+</section>
+
+<section class="welcome" id="ola">
+  <div class="wrap">
+    <h2 class="serif" data-r>Olá Fernanda<br>e Jonathan.</h2>
+    <p data-r style="--d:150ms">Sejam bem-vindos à apresentação da sua nova marca. Aqui você vai ver como o logotipo foi construído, do rascunho à vetorização, até as simulações realistas que mostram como ele se comporta nas mais variadas situações.</p>
+  </div>
+</section>
+
+<section class="build" id="conceito">
+  <div class="stick">
+    <svg class="sym build-sym" viewBox="228 -482 140 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="scale(1 -1)"><g class="grid"><line class="gl" x1="235" y1="465.2745" x2="360" y2="465.2745"/><line class="gl" x1="235" y1="453.5385" x2="360" y2="453.5385"/><line class="gl" x1="235" y1="438.1903" x2="360" y2="438.1903"/><line class="gl" x1="235" y1="426.7729" x2="360" y2="426.7729"/><line class="gl" x1="235" y1="410.9343" x2="360" y2="410.9343"/><line class="gl" x1="235" y1="394.9245" x2="360" y2="394.9245"/><line class="gl" x1="235" y1="376.5852" x2="360" y2="376.5852"/><line class="gl" x1="247.0093" y1="364" x2="247.0093" y2="477"/><line class="gl" x1="263.6362" y1="364" x2="263.6362" y2="477"/><line class="gl" x1="274.0938" y1="364" x2="274.0938" y2="477"/><line class="gl" x1="290.3187" y1="364" x2="290.3187" y2="477"/><line class="gl" x1="305.229" y1="364" x2="305.229" y2="477"/><line class="gl" x1="321.1798" y1="364" x2="321.1798" y2="477"/><line class="gl" x1="347.862" y1="364" x2="347.862" y2="477"/><line class="gl" x1="235" y1="371.3643" x2="340.6357" y2="477"/><line class="gl" x1="239.16329999999994" y1="477" x2="360" y2="356.16329999999994"/><circle class="gc" cx="263.1932" cy="438.1903" r="27.0842"/><circle class="gc" cx="274.0938" cy="453.8574" r="27.0842"/></g><path class="leaf" d="M247.0093 453.8574 L247.0093 465.2745 L263.1932 465.2745 C278.0889 465.2745 290.2774 453.0861 290.2774 438.1903 L290.2774 426.7729 L274.0938 426.7729 C259.1977 426.7729 247.0093 438.9619 247.0093 453.8574 Z"/><path class="nn" fill-rule="evenodd" d="M315.8487 452.2133 C334.1747 447.6580 347.8620 431.0192 347.8620 411.3360 L347.8620 376.5852 L321.1798 376.5852 L321.1798 411.3354 C321.1798 419.8218 314.2358 426.7658 305.7494 426.7658 L290.4018 426.7658 Z M290.3187 426.6828 L290.3187 376.5852 L263.6362 376.5852 L263.6362 400.0005 Z"/></g></svg>
+    <div>
+      <div class="steps">
+        <div class="on" data-s="0"><div class="cap">01 · Grade</div><h3 class="serif">Tudo começa numa malha.</h3><p>Círculos e linhas na mesma proporção sustentam cada curva e cada corte do símbolo.</p></div>
+        <div data-s="1"><div class="cap">02 · O N</div><h3 class="serif">Primeiro, a letra.</h3><p>Hastes firmes, uma diagonal a 45° e arcos que acolhem. A base de tudo é o N.</p></div>
+        <div data-s="2"><div class="cap">03 · A folha</div><h3 class="serif">E ela nasce de dentro.</h3><p>Não foi acrescentada. Surgiu da mesma geometria que forma a letra.</p></div>
+        <div data-s="3"><div class="cap">04 · Forma final</div><h3 class="serif">Um N que brota.</h3><p>Estrutura e crescimento num só gesto. Esse é o símbolo da Nutrio.</p></div>
+      </div>
+      <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="text" id="historia">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="col">
+        <div class="cap" data-r>Clínica Nutrio</div>
+        <h3 class="serif" data-r>O ponto de partida</h3>
+        <p data-r>Na reunião de briefing combinamos uma regra: nada de folha. A folha virou o clichê da nutrição. Está em quase todo consultório, em quase todo cartão de visita, e de tanto aparecer deixou de dizer alguma coisa.</p>
+        <p data-r>Então começamos pela letra.</p>
+        <h3 class="serif" data-r>O que nasceu do N</h3>
+        <p data-r>Nos rabiscos, testando proporções, cortes e curvas, o N foi ganhando forma. Quando a diagonal cortou as hastes e os arcos se encontraram, apareceu um desenho que ninguém tinha colocado ali: no topo da letra, uma folha começava a brotar.</p>
+        <p data-r>Não acrescentamos a folha ao logo. Ela saiu de dentro da letra, da mesma geometria que forma o N. E essa é a ideia da Nutrio.</p>
+      </div>
+      <div class="col">
+        <h3 class="serif" data-r>O conceito: transformação que nasce de dentro</h3>
+        <p data-r>A Nutrio trabalha com a abordagem terapêutica do comportamento alimentar. Ela não começa pela dieta, pela proibição ou pela regra imposta de fora. O trabalho é entender a relação de cada pessoa com a comida, com o corpo e com as próprias escolhas.</p>
+        <p data-r>O símbolo conta a mesma história. A mudança não é colada por cima, ela germina de dentro. Primeiro vem uma estrutura firme, o N, e dela nasce o crescimento, a folha. Quando a base está bem construída, o resultado aparece naturalmente e dura.</p>
+        <h3 class="serif" data-r>A geometria do símbolo</h3>
+        <p data-r>As hastes verticais representam a base, o apoio e a constância. O processo da Nutrio é feito de acompanhamento e não de soluções rápidas. A diagonal a 45° é o movimento para cima, a evolução, o paciente avançando no seu próprio tempo. Os arcos trazem acolhimento. A folha no topo é o resultado: saúde, leveza, vida nova brotando.</p>
+        <h3 class="serif" data-r>Uma marca pronta para crescer</h3>
+        <p data-r>Hoje a Nutrio é uma clínica de nutrição e emagrecimento. Amanhã ela pode reunir psicólogos, médicos do esporte e outros profissionais que cuidam da pessoa por inteiro. Por isso o N é estrutura: um lugar onde diferentes especialidades crescem a partir da mesma raiz, sem a marca precisar ser refeita.</p>
+      </div>
+    </div>
+    <p class="big serif" data-r>A transformação que nasce de dentro.</p>
+  </div>
+</section>
+
+<section class="cores" id="cores">
+  <div class="wrap">
+    <div class="intro">
+      <div><div class="cap" data-r>Cores</div><h2 class="serif" data-r>A paleta vem da natureza e do cuidado.</h2></div>
+      <div data-r style="--d:120ms">
+        <p><strong style="font-weight:500">Olive</strong> é a cor principal. Um verde profundo e maduro, que traz equilíbrio, saúde e confiança sem cair no verde óbvio e saturado da nutrição comum.</p><br>
+        <p><strong style="font-weight:500">Sand</strong> é a cor que acompanha. Um tom quente e acolhedor, que lembra pele, terra e conforto. É ela que dá à marca o lado humano.</p><br>
+        <p>Em casos pontuais e escolhidos entra o <strong style="font-weight:500">dourado</strong>, aplicado em hot stamping, para elevar a marca a um nível de elegância e exclusividade. Por ser raro, tem impacto.</p>
+      </div>
+    </div>
+    <div class="swatches"><div class="sw" data-r style="--c:#717552;--t:#F3E6D3"><div class="chip"><b>OLIVE</b></div><p><strong>Olive</strong>HEX #717552<br>RGB 113 117 82<br>CMYK 3 0 30 54<br><em>Cor principal e institucional.</em></p></div><div class="sw" data-r style="--c:#D1B493;--t:#fff"><div class="chip"><b>SAND</b></div><p><strong>Sand</strong>HEX #D1B493<br>RGB 209 180 147<br>CMYK 0 14 30 18<br><em>Cor de apoio e acolhimento.</em></p></div><div class="sw" data-r style="--c:#BF8182;--t:#F3E6D3"><div class="chip"><b>ROSE</b></div><p><strong>Rose</strong>HEX #BF8182<br>RGB 191 129 130<br>CMYK 0 32 32 25<br><em>Acento, detalhes pontuais.</em></p></div><div class="sw" data-r style="--c:#866553;--t:#F3E6D3"><div class="chip"><b>TAUPE</b></div><p><strong>Taupe</strong>HEX #866553<br>RGB 134 101 83<br>CMYK 0 25 38 47<br><em>Contraste, textos e linhas.</em></p></div><div class="sw" data-r style="--c:#F3E6D3;--t:#866553"><div class="chip"><b>IVORY</b></div><p><strong>Ivory</strong>HEX #F3E6D3<br>RGB 243 230 211<br>CMYK 0 5 13 5<br><em>Base, papelaria e respiro.</em></p></div><div class="sw gold" data-r><div class="chip"><b>GOLD</b></div><p><strong>Dourado · uso restrito</strong>HEX #B58653 (referência)<br>RGB 181 134 83<br>CMYK 0 26 54 29<br><em>Hot stamping, só em casos raros e específicos.</em></p></div></div>
+    <div class="prop" data-r><i style="width:40%;background:#717552;color:#F3E6D3">40%</i><i style="width:25%;background:#F3E6D3;color:#866553">25%</i><i style="width:20%;background:#D1B493;color:#fff">20%</i><i style="width:8%;background:#866553;color:#F3E6D3">8%</i><i style="width:5%;background:#BF8182;color:#F3E6D3">5%</i><i style="width:2%;background:linear-gradient(135deg,#E3C59A,#8F5D2F)"></i></div>
+  </div>
+</section>
+
+<section class="tipo" id="tipografia">
+  <div class="wrap">
+    <div class="cap" data-r>Tipografia</div>
+    <h2 class="serif" data-r>Letras caixa alta, sem serifa.</h2>
+    <div class="spec" data-r>NUTRIO</div>
+    <div class="spec-s" data-r>CLÍNICA</div>
+    <div class="cols">
+      <p data-r>O nome é composto em letras caixa alta, sem serifa, com desenho limpo e espaçamento generoso, unissex.</p>
+      <p data-r style="--d:120ms">A leitura é fácil em qualquer distância e a aplicação funciona do bordado no jaleco até a fachada, passando pelo perfil do Instagram. É uma tipografia que respira, firme e ao mesmo tempo leve, como o processo que a Nutrio propõe.</p>
+    </div>
+  </div>
+</section>
+
+<section class="attr" id="atributos">
+  <div class="wrap">
+    <div class="cap" data-r>Atributos da marca</div>
+    <h2 class="serif" data-r>O que a marca transmite.</h2>
+    <ul><li data-r style="--d:0ms">Acolhedora</li><li data-r style="--d:90ms">Moderna</li><li data-r style="--d:180ms">Transformadora</li><li data-r style="--d:270ms">Elegante</li><li data-r style="--d:360ms">Minimalista</li><li data-r style="--d:450ms">Natural</li></ul>
+  </div>
+</section>
+
+<section class="full" aria-hidden="true"><img data-par src="img/p07.jpg" alt=""></section>
+
+<section class="dark say" id="agora"><p class="serif" data-r>A partir de agora quem fala com você é a sua marca.</p></section>
+
+<section class="shots" id="marca">
+  <div class="wrap"><div class="cap" data-r>O logotipo</div><h2 class="serif" data-r>O símbolo e suas versões.</h2></div>
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p09.jpg" alt="O símbolo em material"></div><figcaption><span>01</span>O símbolo em material</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p10.jpg" alt="Versão principal"></div><figcaption><span>02</span>Versão principal</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p11.jpg" alt="Fundo Olive"></div><figcaption><span>03</span>Fundo Olive</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p12.jpg" alt="Fundo Sand"></div><figcaption><span>04</span>Fundo Sand</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p13.jpg" alt="Símbolo sobre Olive"></div><figcaption><span>05</span>Símbolo sobre Olive</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p14.jpg" alt="Símbolo sobre Sand"></div><figcaption><span>06</span>Símbolo sobre Sand</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p15.jpg" alt="Símbolo sobre branco"></div><figcaption><span>07</span>Símbolo sobre branco</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p16.jpg" alt="Malha de construção"></div><figcaption><span>08</span>Malha de construção</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p17.jpg" alt="A folha que nasce"></div><figcaption><span>09</span>A folha que nasce</figcaption></figure>
+
+</section>
+
+<section class="vars" id="variacoes">
+  <div class="wrap"><div class="cap" data-r>Variações da marca</div></div>
+  <img data-r src="variacoes.svg" alt="Variações do logo da Clínica Nutrio">
+</section>
+
+<section class="shots" id="aplicacoes">
+  <div class="wrap"><div class="cap" data-r>Aplicações</div><h2 class="serif" data-r>A marca no mundo real.</h2></div>
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p20.jpg" alt="Aplicação 1"></div><figcaption><span>01</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p21.jpg" alt="Aplicação 2"></div><figcaption><span>02</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p22.jpg" alt="Aplicação 3"></div><figcaption><span>03</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p23.jpg" alt="Aplicação 4"></div><figcaption><span>04</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p24.jpg" alt="Aplicação 5"></div><figcaption><span>05</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p25.jpg" alt="Aplicação 6"></div><figcaption><span>06</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p26.jpg" alt="Aplicação 7"></div><figcaption><span>07</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p27.jpg" alt="Aplicação 8"></div><figcaption><span>08</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p28.jpg" alt="Aplicação 9"></div><figcaption><span>09</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p29.jpg" alt="Aplicação 10"></div><figcaption><span>10</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p30.jpg" alt="Aplicação 11"></div><figcaption><span>11</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p31.jpg" alt="Aplicação 12"></div><figcaption><span>12</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p32.jpg" alt="Aplicação 13"></div><figcaption><span>13</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p33.jpg" alt="Aplicação 14"></div><figcaption><span>14</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p34.jpg" alt="Aplicação 15"></div><figcaption><span>15</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p35.jpg" alt="Aplicação 16"></div><figcaption><span>16</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p36.jpg" alt="Aplicação 17"></div><figcaption><span>17</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p37.jpg" alt="Aplicação 18"></div><figcaption><span>18</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p38.jpg" alt="Aplicação 19"></div><figcaption><span>19</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p39.jpg" alt="Aplicação 20"></div><figcaption><span>20</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p40.jpg" alt="Aplicação 21"></div><figcaption><span>21</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p41.jpg" alt="Aplicação 22"></div><figcaption><span>22</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p42.jpg" alt="Aplicação 23"></div><figcaption><span>23</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p43.jpg" alt="Aplicação 24"></div><figcaption><span>24</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p44.jpg" alt="Aplicação 25"></div><figcaption><span>25</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p45.jpg" alt="Aplicação 26"></div><figcaption><span>26</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" data-par src="img/p46.jpg" alt="Aplicação 27"></div><figcaption><span>27</span>Aplicação</figcaption></figure>
+
+</section>
+
+<section class="end" id="fim">
+  <div class="cap">Obrigado</div>
+  <h2 class="serif" data-r>Aguardo seu feedback para dar continuidade à criação do restante da identidade visual.</h2>
+  <div class="row"><span>Ivancco Design</span><span>49 98812 7373</span><a href="https://www.ivancco.com.br" target="_blank" rel="noopener">www.ivancco.com.br</a></div>
+</section>
+
+<audio id="aud" src="trilha.mp3" loop preload="auto"></audio>
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var aud=$('#aud'),snd=$('#snd'),gate=$('#gate'),want=false,fadeT;
+function fadeTo(v,ms){clearInterval(fadeT);var s=aud.volume,t0=Date.now();fadeT=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/ms);aud.volume=Math.max(0,Math.min(1,s+(v-s)*k));if(k>=1){clearInterval(fadeT);if(v===0)aud.pause()}},40)}
+function play(){aud.volume=0;var p=aud.play();if(p&&p.catch)p.catch(function(){});fadeTo(.55,3000);snd.classList.remove('mute')}
+function mute(){fadeTo(0,700);snd.classList.add('mute')}
+function openGate(withSound){document.body.classList.remove('lock');gate.classList.add('out');snd.classList.add('on');if(withSound){want=true;play()}else{snd.classList.add('mute')}}
+$('#start').addEventListener('click',function(){openGate(true);setTimeout(function(){$('#abertura').scrollIntoView({behavior:'auto'})},0)});
+$('#skip').addEventListener('click',function(e){e.preventDefault();openGate(true);setTimeout(function(){$('#conceito').scrollIntoView({behavior:'auto'})},0)});
+snd.addEventListener('click',function(){if(snd.classList.contains('mute')){want=true;play()}else{want=false;mute()}});
+document.addEventListener('visibilitychange',function(){if(document.hidden){aud.pause()}else if(!snd.classList.contains('mute')&&gate.classList.contains('out')){aud.play().catch(function(){})}});
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('[data-r]').forEach(function(el){io.observe(el)});
+/* scroll */
+var bar=$('#bar'),pars=$$('[data-par]'),build=$('#conceito'),sym=$('.build-sym'),steps=$$('.steps div'),dots=$$('.dots i');
+$$('.build-sym .gl').forEach(function(l){var x1=+l.getAttribute('x1'),y1=+l.getAttribute('y1'),x2=+l.getAttribute('x2'),y2=+l.getAttribute('y2');l.style.setProperty('--len',Math.hypot(x2-x1,y2-y1).toFixed(1))});
+function cl(v){return v<0?0:v>1?1:v}
+function tick(){
+ var h=document.documentElement,sc=h.scrollTop||document.body.scrollTop,max=h.scrollHeight-innerHeight;
+ bar.style.width=(max>0?sc/max*100:0)+'%';
+ var vh=innerHeight;
+ pars.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;var k=(r.top+r.height/2-vh/2)/vh;var ex=im.offsetHeight-im.parentNode.offsetHeight;im.style.transform='translate3d(0,'+(-ex/2+k*-ex*.55).toFixed(1)+'px,0)'});
+ var r=build.getBoundingClientRect(),tot=r.height-vh,p=cl(-r.top/tot);
+ sym.style.setProperty('--g',cl(p/.2));
+ sym.style.setProperty('--c',cl((p-.1)/.2));
+ sym.style.setProperty('--n',cl((p-.3)/.15));
+ sym.style.setProperty('--l',cl((p-.55)/.2));
+ var gr=1-cl((p-.85)/.1)*.85;
+ $$('.build-sym .grid',build).forEach(function(g){g.style.opacity=gr});
+ var si=p<.28?0:p<.5?1:p<.75?2:3;
+ steps.forEach(function(s,i){s.classList.toggle('on',i===si)});dots.forEach(function(d,i){d.classList.toggle('on',i===si)});
+}
+var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){tick();ticking=false})}},{passive:true});addEventListener('resize',tick);tick();
+var started=false;
+function begin(){if(started||snd.classList.contains('mute')&&started)return;var pr=aud.play();aud.volume=0;if(pr&&pr.then){pr.then(function(){started=true;want=true;fadeTo(.55,3000);snd.classList.remove('mute');['pointerdown','keydown','touchend','click'].forEach(function(e){removeEventListener(e,unlock,true)})}).catch(function(){})}}
+function unlock(){if(!started&&!userMuted)begin()}
+var userMuted=false;
+snd.addEventListener('click',function(){userMuted=snd.classList.contains('mute')?false:true});
+['pointerdown','keydown','touchend','click'].forEach(function(e){addEventListener(e,unlock,true)});
+aud.volume=0;var ap=aud.play();if(ap&&ap.then){ap.then(function(){started=true;want=true;fadeTo(.55,4000);snd.classList.add('on')}).catch(function(){})}
+if(location.hash&&location.hash!=='#'){openGate(true)}
+})();
+</script>
+</body>
+</html>
