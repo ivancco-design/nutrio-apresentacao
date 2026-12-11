@@ -6,146 +6,156 @@
 <title>Clínica Nutrio · Identidade visual</title>
 <meta name="description" content="Apresentação da identidade visual da Clínica Nutrio.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#717552">
+<meta name="theme-color" content="#613D4B">
 <meta property="og:title" content="Clínica Nutrio · Identidade visual">
-<meta property="og:image" content="hd/p17-m.jpg">
+<meta property="og:image" content="hd/p09-m.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
 <style>
-:root{--olive:#717552;--sand:#D1B493;--ivory:#F3E6D3;--taupe:#866553;--ink:#231F20;--ease:cubic-bezier(.2,.7,.1,1)}
+/* Gotham: usa a fonte instalada no aparelho ou os arquivos em /fonts. Sem eles, Montserrat assume como substituta. */
+@font-face{font-family:"Gotham Nutrio";font-weight:100;src:local("Gotham Thin"),local("Gotham-Thin"),url("fonts/Gotham-Thin.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:200;src:local("Gotham XLight"),local("Gotham-XLight"),url("fonts/Gotham-XLight.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:300;src:local("Gotham Light"),local("Gotham-Light"),url("fonts/Gotham-Light.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:400;src:local("Gotham Book"),local("Gotham-Book"),url("fonts/Gotham-Book.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:500;src:local("Gotham Medium"),local("Gotham-Medium"),url("fonts/Gotham-Medium.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:700;src:local("Gotham Bold"),local("Gotham-Bold"),url("fonts/Gotham-Bold.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:800;src:local("Gotham Black"),local("Gotham-Black"),url("fonts/Gotham-Black.woff2") format("woff2")}
+@font-face{font-family:"Gotham Nutrio";font-weight:900;src:local("Gotham Ultra"),local("Gotham-Ultra"),url("fonts/Gotham-Ultra.woff2") format("woff2")}
+:root{--bord:#613D4B;--champ:#DABBA2;--rose:#B9847D;--taupe:#94786F;--ivory:#F2E4D7;--ink:#231F20;--ease:cubic-bezier(.2,.7,.1,1);--f:"Gotham Nutrio","Gotham","Montserrat","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:300 clamp(15px,1.15vw,18px)/1.7 Jost,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--ivory);overflow-x:hidden}
+body{font:400 clamp(15px,1.1vw,17px)/1.75 var(--f);color:var(--ink);background:var(--ivory);overflow-x:hidden}
 body.lock{overflow:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-.serif{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:300}
-.cap{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+.h{font-weight:300;letter-spacing:-.01em}
+.cap{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;font-weight:500}
 section{position:relative}
 .wrap{width:min(1120px,88vw);margin:0 auto}
-/* reveal */
 [data-r]{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0ms)}
 [data-r].in{opacity:1;transform:none}
 .shot[data-r]{transform:translateY(60px) scale(.97)}
 .shot[data-r].in{transform:none}
 /* gate */
-#gate{position:fixed;inset:0;z-index:100;background:var(--olive);color:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity 1.4s var(--ease),visibility 1.4s,transform 1.4s var(--ease)}
+#gate{position:fixed;inset:0;z-index:100;background:var(--bord);color:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity 1.4s var(--ease),visibility 1.4s,transform 1.4s var(--ease)}
 #gate.out{opacity:0;visibility:hidden;transform:scale(1.04)}
-.gate-sym{width:min(190px,42vw);height:auto;margin-bottom:34px;overflow:visible}
-.sym .leaf,.sym .nn{fill:var(--sand)}
-.sym .gl,.sym .gc{fill:none;stroke:rgba(243,230,211,.55);stroke-width:.35;stroke-dasharray:1.5 .9}
-.gate-sym .grid{opacity:.0}
-.gate-sym .leaf{transform-box:fill-box;transform-origin:100% 100%;animation:leaf 1.6s .5s var(--ease) both}
-.gate-sym .nn{animation:nrise 1.4s .15s var(--ease) both}
-.gate-sym .grid{animation:gridin 3s .9s ease both}
-@keyframes leaf{from{opacity:0;transform:scale(.2) rotate(-25deg)}to{opacity:1;transform:none}}
-@keyframes nrise{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
-@keyframes gridin{0%{opacity:0}40%{opacity:1}100%{opacity:.55}}
-#gate .cap{opacity:.75;animation:fade 1.4s 1.2s both}
-#gate h1{font-size:clamp(34px,6vw,76px);line-height:1.05;margin:14px 0 6px;animation:fade 1.4s 1.5s both}
-#gate .yr{opacity:.7;animation:fade 1.4s 1.7s both}
-.btn{margin-top:42px;appearance:none;border:1px solid rgba(243,230,211,.7);background:transparent;color:var(--ivory);font:400 .72rem/1 Jost;letter-spacing:.3em;text-transform:uppercase;padding:20px 34px;border-radius:99px;cursor:pointer;transition:.5s var(--ease);animation:fade 1.4s 2s both}
-.btn:hover{background:var(--ivory);color:var(--olive)}
-.skip{margin-top:20px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;opacity:.6;text-decoration:none;animation:fade 1.4s 2.3s both}
+#gate .cap{color:var(--champ);animation:fade 1.4s .3s both}
+#gate h1{font-weight:200;font-size:clamp(34px,6vw,76px);line-height:1.05;letter-spacing:.02em;margin:16px 0 8px;animation:fade 1.4s .6s both}
+#gate .yr{opacity:.7;animation:fade 1.4s .9s both;font-size:.66rem}
+.btn{margin-top:42px;appearance:none;border:1px solid rgba(242,228,215,.6);background:transparent;color:var(--ivory);font:500 .7rem/1 var(--f);letter-spacing:.3em;text-transform:uppercase;padding:20px 34px;border-radius:99px;cursor:pointer;transition:.5s var(--ease);animation:fade 1.4s 1.2s both}
+.btn:hover{background:var(--ivory);color:var(--bord)}
+.skip{margin-top:20px;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;opacity:.6;text-decoration:none;animation:fade 1.4s 1.5s both}
 .skip:hover{opacity:1}
-.note{margin-top:10px;font-size:.78rem;opacity:.65;animation:fade 1.4s 2s both}
+.note{margin-top:10px;font-size:.78rem;opacity:.65;animation:fade 1.4s 1.2s both}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:var(--o,1);transform:none}}
-/* sound toggle */
-#snd{position:fixed;right:22px;bottom:22px;z-index:90;width:48px;height:48px;border-radius:50%;border:1px solid rgba(113,117,82,.5);background:rgba(243,230,211,.85);backdrop-filter:blur(8px);display:flex;gap:3px;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:.6s}
+#snd{position:fixed;right:22px;bottom:22px;z-index:90;width:48px;height:48px;border-radius:50%;border:1px solid rgba(97,61,75,.5);background:rgba(242,228,215,.88);backdrop-filter:blur(8px);display:flex;gap:3px;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:.6s}
 #snd.on{opacity:1;pointer-events:auto}
-#snd i{width:2px;height:14px;background:var(--olive);transform-origin:center;animation:eq 1s ease-in-out infinite}
+#snd i{width:2px;height:14px;background:var(--bord);transform-origin:center;animation:eq 1s ease-in-out infinite}
 #snd i:nth-child(2){animation-delay:.2s}#snd i:nth-child(3){animation-delay:.4s}#snd i:nth-child(4){animation-delay:.1s}
 #snd.mute i{animation:none;transform:scaleY(.2)}
 @keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
-#bar{position:fixed;left:0;top:0;height:2px;width:0;background:var(--olive);z-index:80}
+#bar{position:fixed;left:0;top:0;height:2px;width:0;background:var(--bord);z-index:80}
 /* hero */
 .hero{min-height:100svh;background:var(--ink);color:var(--ivory);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,5vw,64px)}
-.hero h2{font-size:clamp(40px,8vw,120px);line-height:.98;max-width:12ch}
+.hero h2{font-weight:200;font-size:clamp(40px,8vw,120px);line-height:1;letter-spacing:-.01em;max-width:12ch}
 .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
-.hint{display:flex;align-items:center;gap:14px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
-.hint:after{content:"";width:1px;height:46px;background:currentColor;animation:drop 2s ease-in-out infinite;transform-origin:top}
-@keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
 .ilogo{width:clamp(130px,15vw,210px);height:auto;margin:-10px -10px 0 0}
+.hint{display:flex;align-items:center;gap:14px;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
+.hint:after{content:"";width:1px;height:46px;background:currentColor;animation:drop 2s ease-in-out infinite;transform-origin:top}
+@keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 /* welcome */
 .welcome{padding:clamp(90px,14vw,200px) 0;background:var(--ivory)}
-.welcome h2{font-size:clamp(38px,6.4vw,92px);line-height:1.05;margin-bottom:34px}
-.welcome p{max-width:46ch;opacity:.85}
-.dark{background:var(--ink);color:var(--ivory)}
-.say{min-height:70svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 6vw}
-.say p{font-size:clamp(26px,4vw,56px);line-height:1.25;max-width:22ch}
-/* build */
-.build{height:420svh;background:var(--olive);color:var(--ivory)}
-.stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 6vw}
-.build-sym{width:min(520px,80%);height:auto;margin:auto;overflow:visible}
-.build-sym .grid{opacity:1}
-.build-sym .gl{stroke-dasharray:var(--len) var(--len);stroke-dashoffset:calc(var(--len) * (1 - var(--g,0)))}
-.build-sym .gc{stroke-dasharray:180 180;stroke-dashoffset:calc(180 * (1 - var(--c,0)))}
-.build-sym .nn{opacity:var(--n,0)}
-.build-sym .leaf{opacity:var(--l,0);transform-box:fill-box;transform-origin:100% 100%;transform:scale(calc(.3 + .7 * var(--l,0))) rotate(calc(-20deg * (1 - var(--l,0))))}
-.steps{position:relative;height:260px}
-.steps div{position:absolute;inset:0;opacity:0;transform:translateY(20px);transition:.9s var(--ease)}
-.steps div.on{opacity:1;transform:none}
-.steps h3{font-size:clamp(34px,4.6vw,64px);line-height:1.05;margin:12px 0 18px}
-.steps p{max-width:34ch;opacity:.85}
-.dots{display:flex;gap:10px;margin-top:30px}.dots i{width:28px;height:1px;background:rgba(243,230,211,.35);transition:.6s}.dots i.on{background:var(--ivory);width:56px}
-/* texto */
-.text{padding:clamp(80px,12vw,180px) 0}
-.text .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px)}
-.text h3{font-size:clamp(30px,3.6vw,52px);line-height:1.1;margin-bottom:22px}
-.text p+p{margin-top:1.1em}
-.text .col>*+h3{margin-top:2em}
-.big{font-size:clamp(34px,5.4vw,78px);line-height:1.1;margin:8vw 0 0;max-width:20ch}
-/* cores */
-.cores{padding:clamp(80px,12vw,180px) 0;background:var(--ivory)}
-.cores h2,.tipo h2,.attr h2{font-size:clamp(40px,6vw,88px);line-height:1;margin:14px 0 26px}
-.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px}
-.sw .chip{height:min(46vw,380px);border-radius:26px;background:var(--c);display:flex;align-items:center;justify-content:center;color:var(--t);transition:transform .8s var(--ease);box-shadow:inset 0 0 0 1px rgba(113,117,82,.16)}
-.sw:hover .chip{transform:translateY(-8px)}
-.sw .chip b{font:400 .7rem Jost;letter-spacing:.4em;writing-mode:vertical-rl}
-.sw.gold .chip{background:linear-gradient(135deg,#E3C59A,#D0A876 35%,#B58653 65%,#8F5D2F);color:#FFF7EA}
-.sw p{font-size:.72rem;line-height:1.6;margin-top:14px;opacity:.85}
-.sw strong{display:block;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:4px}
-.sw em{display:block;margin-top:8px;font-style:normal;opacity:.7}
-.prop{display:flex;height:34px;border-radius:99px;overflow:hidden;margin-top:60px;border:1px solid rgba(113,117,82,.25)}
-.prop i{display:block;font:400 .65rem/34px Jost;padding-left:12px;transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease)}
-.prop.in i{transform:none}
-.cores .intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
-/* tipo */
-.tipo{padding:clamp(80px,12vw,180px) 0;background:var(--sand)}
-.tipo-img{width:100%;height:auto;border-radius:28px;margin-top:6vw;display:block}
-.tipo .spec{font:300 clamp(60px,15vw,230px)/1 Jost;letter-spacing:.18em;color:var(--olive);margin:6vw 0 0;white-space:nowrap}
-.tipo .spec-s{font:300 clamp(18px,2vw,28px) Jost;letter-spacing:.4em;color:var(--olive);margin-top:14px}
-.tipo .cols{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:40px}
-/* attr */
-.attr{padding:clamp(80px,12vw,180px) 0;background:var(--olive);color:var(--ivory);text-align:center}
-.attr ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:900px;margin:56px auto 0}
-.attr li{font:italic 300 clamp(22px,3vw,40px) 'Cormorant Garamond',serif;padding:18px 40px;border:1px solid rgba(243,230,211,.5);border-radius:99px;transition:.5s var(--ease)}
-.attr li:hover{background:var(--ivory);color:var(--olive)}
-/* photos */
+.welcome h2{font-size:clamp(36px,6vw,88px);line-height:1.05;margin-bottom:34px}
+.welcome p{max-width:50ch;opacity:.85}
+.intro{background:var(--ink);color:var(--ivory);min-height:70svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:90px 6vw}
+.intro p{max-width:34ch;font-weight:300;font-size:clamp(18px,2.3vw,32px);line-height:1.5}
+/* atributos */
+.attr{padding:clamp(80px,12vw,180px) 0;background:#fff;text-align:center}
+.attr h2{font-size:clamp(36px,5.4vw,78px);line-height:1;margin:14px 0 18px}
+.attr .lead{max-width:44ch;margin:0 auto;opacity:.7}
+.attr ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:900px;margin:56px auto 0}
+.attr li{font-weight:400;font-size:clamp(15px,1.5vw,20px);padding:18px 42px;background:var(--ink);color:var(--ivory);border-radius:99px;transition:.5s var(--ease)}
+.attr li:hover{background:var(--bord)}
+/* foto bussola */
 .full{background:#fff}
 .full img{width:min(1500px,100%);height:auto;margin:0 auto}
+/* logo surgindo */
+.lin{height:300svh;background:var(--ivory);color:var(--bord)}
+.lin .stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.logo{width:min(560px,74vw);height:auto;fill:currentColor;overflow:visible}
+.logo .ic{transform-box:fill-box;transform-origin:center;opacity:0}
+.logo .lt,.logo #lg-c{opacity:0}
+.lin .cap{margin-top:34px;color:var(--taupe);opacity:0}
+/* grade */
+.build{height:480svh;background:var(--bord);color:var(--ivory)}
+.stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:4vw;padding:0 6vw}
+.gsvg{width:min(640px,92%);height:auto;margin:auto;overflow:visible;max-height:86svh}
+.gsvg .gl,.gsvg .gc{fill:none;stroke:var(--champ);stroke-width:.2;stroke-dasharray:1;stroke-dashoffset:1;opacity:.85}
+.gsvg #gi{fill:var(--ivory);opacity:.22}
+.steps{position:relative;height:280px}
+.steps>div{position:absolute;inset:0;opacity:0;transform:translateY(20px);transition:.9s var(--ease)}
+.steps>div.on{opacity:1;transform:none}
+.steps h3{font-weight:200;font-size:clamp(32px,4.2vw,58px);line-height:1.08;margin:12px 0 18px}
+.steps p{max-width:36ch;opacity:.85}
+.steps .cap{color:var(--champ)}
+.dots{display:flex;gap:10px;margin-top:30px}.dots i{width:28px;height:1px;background:rgba(242,228,215,.35);transition:.6s}.dots i.on{background:var(--ivory);width:56px}
+/* cores */
+.cores{padding:clamp(80px,12vw,180px) 0;background:var(--ivory)}
+.cores h2,.tipo h2,.fam h2{font-size:clamp(38px,5.8vw,86px);line-height:1;margin:14px 0 26px}
+.cores .intro2{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end}
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px}
+.sw .chip{height:min(46vw,380px);border-radius:26px;background:var(--c);display:flex;align-items:center;justify-content:center;color:var(--t);transition:transform .8s var(--ease);box-shadow:inset 0 0 0 1px rgba(97,61,75,.16)}
+.sw:hover .chip{transform:translateY(-8px)}
+.sw .chip b{font:500 .68rem var(--f);letter-spacing:.4em;writing-mode:vertical-rl}
+.sw.gold .chip{background:linear-gradient(135deg,#E3C59A,#D0A876 35%,#B58653 65%,#8F5D2F);color:#FFF7EA;box-shadow:none}
+.sw p{font-size:.7rem;line-height:1.65;margin-top:14px;opacity:.85}
+.sw strong{display:block;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:4px}
+.sw em{display:block;margin-top:8px;font-style:normal;opacity:.7}
+.prop{display:flex;height:34px;border-radius:99px;overflow:hidden;margin-top:60px;border:1px solid rgba(97,61,75,.25)}
+.prop i{display:block;font:500 .65rem/34px var(--f);padding-left:12px;transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease)}
+.prop.in i{transform:none}
+.proplab{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;margin-top:60px;opacity:.7}
+/* tipografia */
+.tipo{padding:clamp(80px,12vw,180px) 0;background:var(--champ);color:var(--bord)}
+.tipo .cols{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:30px}
+.wordbox{background:var(--bord);border-radius:28px;padding:clamp(40px,7vw,110px);margin-top:6vw}
+.wordsvg{width:100%;height:auto;fill:var(--ivory);display:block}
+.big-aa{font-weight:300;font-size:clamp(120px,22vw,320px);line-height:.9;letter-spacing:-.04em;margin-top:6vw}
+.big-aa small{font-size:.14em;letter-spacing:.34em;font-weight:500;text-transform:uppercase;margin-left:3vw}
+/* familia */
+.fam{padding:clamp(80px,12vw,180px) 0;background:var(--bord);color:var(--ivory)}
+.fam .cap{color:var(--champ)}
+.wrow{display:grid;grid-template-columns:150px 1fr auto;align-items:baseline;gap:22px;padding:20px 0;border-top:1px solid rgba(242,228,215,.18);font-weight:var(--w)}
+.wrow:last-child{border-bottom:1px solid rgba(242,228,215,.18)}
+.wn{font:500 .66rem var(--f);letter-spacing:.26em;text-transform:uppercase;color:var(--champ)}
+.ws{font-size:clamp(28px,4.6vw,64px);line-height:1.1}
+.wa{font-size:clamp(28px,4.6vw,64px);opacity:.5}
+.gly{margin-top:60px;display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.gly p{font-weight:300;font-size:clamp(20px,2.4vw,34px);line-height:1.5;letter-spacing:.04em;word-break:break-all}
+.gly .cap{display:block;margin-bottom:14px}
+/* texto, fotos */
+.dark{background:var(--ink);color:var(--ivory)}
+.say{min-height:70svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 6vw}
+.say p{font-weight:200;font-size:clamp(26px,4vw,56px);line-height:1.25;max-width:22ch}
+.say small{margin-top:46px;font-size:.78rem;opacity:.6;letter-spacing:.08em}
 .shots{padding:clamp(60px,8vw,120px) 0;background:#fff}
 .shots .wrap{margin-bottom:30px}
-.shots h2{font-size:clamp(40px,6vw,88px);line-height:1;margin:14px 0 40px}
+.shots h2{font-weight:300;font-size:clamp(38px,5.8vw,86px);line-height:1;margin:14px 0 40px}
 .shot{margin:0 auto clamp(14px,2vw,28px);width:min(1500px,100%)}
 .frame{background:#fff}
 .frame img{width:100%;height:auto}
-.shot.raw .frame{padding:1.4%}
-.shot.raw .frame img{border-radius:2.2vw}
-figcaption{padding:0 4vw;display:flex;gap:18px;align-items:baseline;margin-top:14px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.65}
-figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing:0}
-.vars{padding:clamp(60px,8vw,120px) 0;background:#fff}
-.vars img,.vars object{width:min(1280px,92vw);margin:40px auto 0;display:block}
+figcaption{padding:0 4vw;display:flex;gap:18px;align-items:baseline;margin-top:14px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;opacity:.65}
+figcaption span{font-weight:200;font-size:1.5rem;letter-spacing:0}
 /* fim */
 .end{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,5vw,64px);background:var(--ink);color:var(--ivory)}
-.end h2{font-size:clamp(34px,6vw,86px);line-height:1.1;margin-top:8vh;max-width:18ch}
-.end .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.end h2{font-weight:200;font-size:clamp(30px,5.4vw,78px);line-height:1.12;margin-top:8vh;max-width:20ch}
+.end .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 @media(max-width:800px){
- .stick{grid-template-columns:1fr;align-content:center;gap:0;padding:0 7vw}.build-sym{width:62%;max-height:36svh}.steps{height:230px}
- .text .grid2,.cores .intro,.tipo .cols{grid-template-columns:1fr}
+ .stick{grid-template-columns:1fr;align-content:center;gap:0;padding:0 7vw}.gsvg{width:70%;max-height:40svh}.steps{height:250px}
+ .cores .intro2,.tipo .cols,.gly{grid-template-columns:1fr}
  .swatches{grid-template-columns:repeat(2,1fr)}.sw .chip{height:40vw}
- 
+ .wrow{grid-template-columns:1fr auto}.wn{grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
 </style>
@@ -155,10 +165,10 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 
 <div id="gate">
   <div class="cap">Identidade visual · 2026</div>
-  <h1 class="serif">Clínica Nutrio</h1>
-  <div class="yr cap" style="font-size:.66rem">Com trilha sonora</div>
+  <h1>Clínica Nutrio</h1>
+  <div class="yr cap">Com trilha sonora</div>
   <button class="btn" id="start">Iniciar a apresentação</button>
-  <a class="skip" href="#conceito" id="skip">Pular a abertura</a>
+  <a class="skip" href="#logo" id="skip">Pular a abertura</a>
   <p class="note">Ative o som do aparelho para uma melhor experiência.</p>
 </div>
 
@@ -166,118 +176,114 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 
 <section class="hero" id="abertura">
   <div class="top"><div class="cap">Projeto de identidade visual</div><img class="ilogo" src="logo-ivancco.png" alt="Ivancco Design"></div>
-  <h2 class="serif" data-r>Clínica Nutrio</h2>
-  <div class="row"><div class="cap">Ivancco Design</div><div class="hint">Role para continuar</div></div>
+  <h2 class="h" data-r>Clínica Nutrio</h2>
+  <div class="row"><div class="cap">Design</div><div class="hint">Role para continuar</div></div>
 </section>
 
 <section class="welcome" id="ola">
   <div class="wrap">
-    <h2 class="serif" data-r>Olá Fernanda<br>e Jonathan.</h2>
-    <p data-r style="--d:150ms">Sejam bem-vindos à apresentação da sua nova marca. Aqui você vai ver como o logotipo foi construído, do rascunho à vetorização, até as simulações realistas que mostram como ele se comporta nas mais variadas situações.</p>
+    <h2 class="h" data-r>Olá Fernanda<br>e Jonathan.</h2>
+    <p data-r style="--d:150ms">Sejam bem-vindos à apresentação da sua nova marca.</p>
   </div>
 </section>
 
-<section class="build" id="conceito">
+<section class="intro"><p data-r>Esta apresentação tem como intuito lhe mostrar como foi construído o seu novo logotipo, desde o rascunho e a vetorização até a criação de simulações realistas, que trazem uma perspectiva real e imersiva de como o seu logo se comportará aplicado nas mais variadas situações.</p></section>
+
+<section class="attr" id="atributos">
+  <div class="wrap">
+    <div class="cap" data-r>Atributos da marca</div>
+    <h2 class="h" data-r>Atributos da Marca</h2>
+    <p class="lead" data-r>Palavras que representam os sentimentos que a marca transmite e suas referências.</p>
+    <ul><li data-r style="--d:0ms">Acolhedora</li><li data-r style="--d:90ms">Moderna</li><li data-r style="--d:180ms">Transformadora</li><li data-r style="--d:270ms">Elegante</li><li data-r style="--d:360ms">Minimalista</li><li data-r style="--d:450ms">Natural</li></ul>
+  </div>
+</section>
+
+<section class="full" aria-hidden="true"><img src="hd/p06.jpg" srcset="hd/p06-m.jpg 2756w, hd/p06.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="" decoding="async"></section>
+
+<section class="lin" id="logo">
   <div class="stick">
-    <svg class="sym build-sym" viewBox="228 -482 140 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="scale(1 -1)"><g class="grid"><line class="gl" x1="235" y1="465.2745" x2="360" y2="465.2745"/><line class="gl" x1="235" y1="453.5385" x2="360" y2="453.5385"/><line class="gl" x1="235" y1="438.1903" x2="360" y2="438.1903"/><line class="gl" x1="235" y1="426.7729" x2="360" y2="426.7729"/><line class="gl" x1="235" y1="410.9343" x2="360" y2="410.9343"/><line class="gl" x1="235" y1="394.9245" x2="360" y2="394.9245"/><line class="gl" x1="235" y1="376.5852" x2="360" y2="376.5852"/><line class="gl" x1="247.0093" y1="364" x2="247.0093" y2="477"/><line class="gl" x1="263.6362" y1="364" x2="263.6362" y2="477"/><line class="gl" x1="274.0938" y1="364" x2="274.0938" y2="477"/><line class="gl" x1="290.3187" y1="364" x2="290.3187" y2="477"/><line class="gl" x1="305.229" y1="364" x2="305.229" y2="477"/><line class="gl" x1="321.1798" y1="364" x2="321.1798" y2="477"/><line class="gl" x1="347.862" y1="364" x2="347.862" y2="477"/><line class="gl" x1="235" y1="371.3643" x2="340.6357" y2="477"/><line class="gl" x1="239.16329999999994" y1="477" x2="360" y2="356.16329999999994"/><circle class="gc" cx="263.1932" cy="438.1903" r="27.0842"/><circle class="gc" cx="274.0938" cy="453.8574" r="27.0842"/></g><path class="leaf" d="M247.0093 453.8574 L247.0093 465.2745 L263.1932 465.2745 C278.0889 465.2745 290.2774 453.0861 290.2774 438.1903 L290.2774 426.7729 L274.0938 426.7729 C259.1977 426.7729 247.0093 438.9619 247.0093 453.8574 Z"/><path class="nn" fill-rule="evenodd" d="M315.8487 452.2133 C334.1747 447.6580 347.8620 431.0192 347.8620 411.3360 L347.8620 376.5852 L321.1798 376.5852 L321.1798 411.3354 C321.1798 419.8218 314.2358 426.7658 305.7494 426.7658 L290.4018 426.7658 Z M290.3187 426.6828 L290.3187 376.5852 L263.6362 376.5852 L263.6362 400.0005 Z"/></g></svg>
+    <svg class="logo" id="lg" viewBox="372 200 246 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clínica Nutrio"><path id="lg-i" class="ic" d="M 513.234375 248.191406 L 523.0625 243.199219 C 523.25 243.101562 523.457031 243.089844 523.644531 243.148438 L 541.378906 248.222656 C 541.792969 248.34375 542.035156 248.777344 541.917969 249.191406 C 541.839844 249.460938 541.628906 249.660156 541.378906 249.730469 L 528.328125 253.464844 C 528.289062 253.761719 528.246094 254.046875 528.199219 254.320312 C 528.136719 254.691406 528.066406 255.078125 527.980469 255.480469 C 527.875 256.007812 527.75 256.539062 527.613281 257.074219 C 527.472656 257.632812 527.320312 258.15625 527.167969 258.652344 C 527.007812 259.167969 526.835938 259.679688 526.652344 260.179688 L 526.636719 260.21875 C 526.457031 260.703125 526.265625 261.191406 526.054688 261.683594 C 525.839844 262.195312 525.621094 262.683594 525.398438 263.148438 C 525.171875 263.617188 524.925781 264.09375 524.664062 264.574219 C 524.40625 265.050781 524.140625 265.515625 523.871094 265.957031 L 523.84375 265.996094 C 523.558594 266.46875 523.277344 266.90625 523.011719 267.300781 C 522.84375 267.550781 522.644531 267.835938 522.414062 268.152344 C 522.203125 268.445312 521.992188 268.726562 521.785156 268.992188 C 521.523438 269.332031 521.03125 269.398438 520.691406 269.132812 C 520.347656 268.871094 520.285156 268.378906 520.550781 268.035156 C 520.761719 267.765625 520.960938 267.5 521.144531 267.238281 C 521.3125 267.007812 521.503906 266.734375 521.710938 266.425781 C 522.007812 265.988281 522.273438 265.574219 522.511719 265.1875 L 522.535156 265.140625 C 522.804688 264.699219 523.058594 264.261719 523.292969 263.828125 C 523.527344 263.394531 523.761719 262.941406 523.988281 262.46875 C 524.214844 261.996094 524.425781 261.53125 524.617188 261.078125 C 524.808594 260.628906 524.992188 260.160156 525.167969 259.679688 L 525.179688 259.640625 C 525.359375 259.160156 525.523438 258.671875 525.675781 258.183594 C 525.835938 257.664062 525.980469 257.164062 526.101562 256.6875 C 526.226562 256.195312 526.34375 255.6875 526.453125 255.167969 C 526.523438 254.824219 526.589844 254.453125 526.65625 254.0625 L 526.675781 253.941406 L 523.632812 254.8125 C 523.433594 254.867188 523.234375 254.84375 523.0625 254.757812 L 513.234375 249.761719 L 509.21875 249.761719 L 509.21875 261.121094 L 514.71875 262.113281 C 514.945312 262.152344 515.15625 262.292969 515.277344 262.511719 L 521.152344 273.308594 C 521.273438 273.53125 521.28125 273.8125 521.152344 274.054688 C 520.945312 274.433594 520.46875 274.574219 520.089844 274.367188 L 517.933594 273.1875 C 517.765625 273.34375 517.601562 273.492188 517.445312 273.628906 C 517.210938 273.835938 516.9375 274.066406 516.628906 274.324219 C 516.222656 274.65625 515.808594 274.984375 515.378906 275.300781 L 515.378906 275.304688 C 514.960938 275.621094 514.527344 275.925781 514.085938 276.226562 C 513.679688 276.5 513.230469 276.785156 512.742188 277.082031 C 512.28125 277.363281 511.820312 277.628906 511.363281 277.878906 C 510.878906 278.140625 510.402344 278.386719 509.933594 278.609375 C 509.46875 278.835938 508.980469 279.054688 508.472656 279.269531 C 507.953125 279.488281 507.449219 279.6875 506.96875 279.867188 L 506.929688 279.878906 C 506.425781 280.0625 505.929688 280.230469 505.4375 280.382812 L 505.402344 280.394531 C 504.90625 280.546875 504.394531 280.691406 503.855469 280.828125 C 503.324219 280.964844 502.792969 281.089844 502.269531 281.195312 C 501.84375 281.28125 501.433594 281.007812 501.347656 280.585938 C 501.261719 280.164062 501.53125 279.75 501.957031 279.664062 C 502.472656 279.558594 502.980469 279.441406 503.472656 279.316406 C 503.949219 279.195312 504.4375 279.054688 504.9375 278.898438 L 504.972656 278.886719 C 505.457031 278.738281 505.933594 278.578125 506.390625 278.410156 L 506.429688 278.394531 C 506.9375 278.207031 507.417969 278.019531 507.863281 277.832031 C 508.316406 277.640625 508.78125 277.429688 509.253906 277.203125 C 509.726562 276.972656 510.179688 276.742188 510.613281 276.507812 C 511.070312 276.257812 511.507812 276.007812 511.933594 275.75 C 512.332031 275.507812 512.757812 275.230469 513.210938 274.925781 C 513.625 274.644531 514.039062 274.351562 514.441406 274.050781 L 514.445312 274.050781 C 514.847656 273.75 515.242188 273.4375 515.636719 273.117188 C 515.863281 272.929688 516.121094 272.707031 516.410156 272.453125 L 516.476562 272.394531 L 509.292969 268.46875 C 509.066406 268.363281 508.894531 268.152344 508.847656 267.886719 L 507.855469 262.191406 L 483.847656 238.183594 L 483.847656 261.335938 C 483.921875 261.480469 483.953125 261.65625 483.921875 261.828125 L 482.835938 267.828125 C 482.796875 268.054688 482.660156 268.265625 482.4375 268.386719 L 471.644531 274.261719 C 471.417969 274.382812 471.136719 274.390625 470.898438 274.261719 C 470.519531 274.054688 470.378906 273.578125 470.585938 273.199219 L 471.535156 271.460938 C 471.320312 271.234375 471.101562 270.992188 470.875 270.734375 C 470.613281 270.441406 470.359375 270.140625 470.109375 269.84375 C 469.777344 269.4375 469.449219 269.019531 469.132812 268.59375 L 469.128906 268.59375 C 468.8125 268.171875 468.503906 267.742188 468.207031 267.300781 C 467.933594 266.894531 467.644531 266.445312 467.347656 265.957031 C 467.070312 265.496094 466.804688 265.035156 466.554688 264.574219 C 466.292969 264.09375 466.046875 263.617188 465.824219 263.148438 C 465.597656 262.683594 465.378906 262.195312 465.164062 261.683594 C 464.941406 261.164062 464.746094 260.664062 464.566406 260.183594 L 464.554688 260.140625 C 464.371094 259.640625 464.203125 259.144531 464.050781 258.652344 L 464.039062 258.613281 C 463.886719 258.121094 463.742188 257.605469 463.605469 257.070312 C 463.46875 256.539062 463.34375 256.007812 463.238281 255.480469 C 463.152344 255.058594 463.421875 254.644531 463.847656 254.558594 C 464.269531 254.472656 464.683594 254.746094 464.769531 255.167969 C 464.875 255.6875 464.992188 256.191406 465.117188 256.6875 C 465.238281 257.164062 465.378906 257.652344 465.535156 258.152344 L 465.542969 258.183594 C 465.695312 258.671875 465.855469 259.148438 466.023438 259.605469 L 466.039062 259.644531 C 466.222656 260.152344 466.414062 260.628906 466.601562 261.078125 C 466.792969 261.53125 467.003906 261.996094 467.230469 262.46875 C 467.460938 262.941406 467.691406 263.394531 467.925781 263.828125 C 468.175781 264.28125 468.425781 264.722656 468.683594 265.148438 C 468.925781 265.546875 469.199219 265.972656 469.507812 266.425781 C 469.789062 266.839844 470.078125 267.25 470.382812 267.65625 L 470.382812 267.660156 C 470.683594 268.058594 470.996094 268.457031 471.316406 268.851562 C 471.558594 269.140625 471.800781 269.421875 472.042969 269.699219 C 472.136719 269.800781 472.230469 269.90625 472.324219 270.011719 L 476.484375 262.402344 C 476.585938 262.175781 476.796875 262.003906 477.0625 261.957031 L 482.277344 261.050781 L 482.277344 249.761719 L 477.984375 249.761719 L 468.15625 254.757812 C 467.988281 254.84375 467.785156 254.867188 467.585938 254.8125 L 449.839844 249.730469 C 449.589844 249.660156 449.378906 249.460938 449.300781 249.191406 C 449.183594 248.777344 449.425781 248.34375 449.839844 248.222656 L 462.84375 244.5 C 462.886719 244.183594 462.933594 243.851562 462.992188 243.511719 C 463.0625 243.058594 463.144531 242.613281 463.238281 242.164062 C 463.34375 241.640625 463.46875 241.105469 463.605469 240.574219 C 463.746094 240.015625 463.898438 239.488281 464.050781 238.996094 L 464.0625 238.964844 C 464.21875 238.457031 464.386719 237.960938 464.566406 237.46875 C 464.75 236.972656 464.949219 236.46875 465.164062 235.960938 C 465.378906 235.453125 465.597656 234.964844 465.824219 234.5 C 466.046875 234.03125 466.292969 233.554688 466.554688 233.070312 C 466.804688 232.613281 467.070312 232.152344 467.347656 231.691406 C 467.644531 231.203125 467.933594 230.753906 468.207031 230.347656 C 468.503906 229.90625 468.8125 229.472656 469.128906 229.050781 C 469.425781 228.652344 469.753906 228.238281 470.109375 227.804688 C 470.382812 227.472656 470.878906 227.425781 471.210938 227.699219 C 471.542969 227.972656 471.589844 228.464844 471.316406 228.796875 C 471.015625 229.164062 470.703125 229.5625 470.382812 229.988281 C 470.078125 230.394531 469.789062 230.808594 469.507812 231.222656 C 469.199219 231.675781 468.925781 232.101562 468.683594 232.5 C 468.425781 232.925781 468.171875 233.363281 467.925781 233.820312 C 467.691406 234.253906 467.460938 234.707031 467.230469 235.179688 C 467.003906 235.652344 466.792969 236.113281 466.601562 236.570312 C 466.40625 237.03125 466.21875 237.507812 466.039062 238.003906 C 465.863281 238.472656 465.703125 238.949219 465.554688 239.429688 L 465.542969 239.460938 C 465.382812 239.984375 465.238281 240.480469 465.117188 240.957031 C 464.992188 241.453125 464.875 241.957031 464.769531 242.476562 C 464.683594 242.898438 464.605469 243.328125 464.535156 243.757812 L 464.492188 244.027344 L 467.574219 243.148438 C 467.761719 243.089844 467.96875 243.101562 468.15625 243.199219 L 477.984375 248.191406 L 482.277344 248.191406 L 482.277344 236.699219 L 476.90625 235.730469 C 476.679688 235.691406 476.46875 235.550781 476.347656 235.332031 L 470.472656 224.539062 C 470.351562 224.3125 470.34375 224.03125 470.472656 223.789062 C 470.679688 223.410156 471.15625 223.269531 471.535156 223.476562 L 473.304688 224.445312 C 473.472656 224.289062 473.648438 224.128906 473.835938 223.964844 C 474.082031 223.75 474.335938 223.535156 474.589844 223.324219 C 475.023438 222.96875 475.441406 222.640625 475.839844 222.34375 L 475.890625 222.304688 C 476.320312 221.984375 476.738281 221.691406 477.132812 221.421875 C 477.539062 221.148438 477.988281 220.859375 478.480469 220.5625 C 478.941406 220.28125 479.398438 220.019531 479.859375 219.769531 C 480.339844 219.507812 480.816406 219.261719 481.285156 219.035156 C 481.75 218.8125 482.238281 218.59375 482.75 218.375 C 483.253906 218.164062 483.753906 217.964844 484.253906 217.78125 C 484.753906 217.597656 485.265625 217.425781 485.78125 217.265625 C 486.277344 217.109375 486.800781 216.960938 487.359375 216.820312 C 487.894531 216.679688 488.425781 216.558594 488.949219 216.453125 C 489.375 216.363281 489.785156 216.636719 489.871094 217.058594 C 489.960938 217.484375 489.6875 217.894531 489.265625 217.980469 C 488.746094 218.089844 488.238281 218.203125 487.746094 218.332031 C 487.269531 218.453125 486.769531 218.597656 486.246094 218.757812 C 485.761719 218.910156 485.273438 219.074219 484.792969 219.25 L 484.789062 219.25 C 484.292969 219.433594 483.816406 219.621094 483.355469 219.816406 C 482.902344 220.007812 482.4375 220.21875 481.964844 220.445312 C 481.492188 220.671875 481.039062 220.90625 480.605469 221.140625 C 480.152344 221.386719 479.710938 221.640625 479.289062 221.898438 C 478.886719 222.140625 478.460938 222.414062 478.007812 222.71875 C 477.582031 223.007812 477.1875 223.289062 476.824219 223.558594 L 476.777344 223.597656 C 476.347656 223.917969 475.949219 224.230469 475.582031 224.53125 C 475.34375 224.730469 475.105469 224.933594 474.867188 225.140625 L 474.757812 225.238281 L 482.332031 229.375 C 482.558594 229.480469 482.730469 229.691406 482.777344 229.957031 L 483.816406 235.914062 L 483.816406 235.9375 L 507.652344 259.769531 L 507.652344 236.289062 C 507.652344 236.234375 507.65625 236.183594 507.667969 236.132812 C 507.667969 236.09375 507.671875 236.054688 507.679688 236.015625 L 508.765625 230.019531 C 508.800781 229.789062 508.941406 229.578125 509.160156 229.457031 L 519.957031 223.582031 C 520.183594 223.460938 520.460938 223.453125 520.703125 223.582031 C 521.082031 223.789062 521.222656 224.265625 521.015625 224.644531 L 519.992188 226.519531 L 520.070312 226.605469 C 520.410156 226.980469 520.757812 227.382812 521.109375 227.804688 C 521.464844 228.238281 521.792969 228.65625 522.09375 229.054688 C 522.40625 229.476562 522.714844 229.90625 523.011719 230.347656 C 523.285156 230.753906 523.574219 231.203125 523.871094 231.691406 C 524.148438 232.152344 524.414062 232.613281 524.664062 233.070312 C 524.925781 233.554688 525.171875 234.03125 525.398438 234.5 C 525.621094 234.96875 525.839844 235.453125 526.054688 235.960938 C 526.277344 236.480469 526.472656 236.984375 526.652344 237.464844 C 526.835938 237.96875 527.007812 238.476562 527.167969 238.996094 C 527.320312 239.488281 527.472656 240.015625 527.613281 240.574219 C 527.75 241.105469 527.875 241.636719 527.980469 242.164062 C 528.066406 242.589844 527.796875 243 527.371094 243.085938 C 526.949219 243.171875 526.539062 242.902344 526.453125 242.476562 C 526.34375 241.957031 526.226562 241.453125 526.101562 240.957031 C 525.980469 240.480469 525.835938 239.980469 525.675781 239.460938 C 525.523438 238.972656 525.359375 238.488281 525.179688 238.003906 C 524.996094 237.496094 524.804688 237.015625 524.617188 236.570312 C 524.425781 236.117188 524.214844 235.652344 523.988281 235.179688 C 523.761719 234.707031 523.527344 234.253906 523.292969 233.820312 C 523.046875 233.363281 522.792969 232.925781 522.535156 232.5 C 522.292969 232.101562 522.019531 231.675781 521.710938 231.222656 C 521.433594 230.808594 521.140625 230.398438 520.835938 229.992188 C 520.515625 229.5625 520.203125 229.164062 519.902344 228.796875 C 519.679688 228.527344 519.445312 228.253906 519.195312 227.976562 L 515.117188 235.441406 C 515.011719 235.667969 514.804688 235.839844 514.539062 235.886719 L 509.21875 236.8125 L 509.21875 248.191406 Z M 492.464844 281.6875 C 492.390625 281.699219 492.3125 281.707031 492.234375 281.699219 C 491.652344 281.640625 491.105469 281.570312 490.585938 281.492188 C 490.066406 281.410156 489.519531 281.3125 488.949219 281.195312 C 488.425781 281.089844 487.890625 280.964844 487.359375 280.828125 C 486.800781 280.683594 486.277344 280.535156 485.78125 280.382812 C 485.265625 280.222656 484.753906 280.050781 484.253906 279.867188 L 484.214844 279.851562 C 483.730469 279.671875 483.242188 279.480469 482.75 279.269531 C 482.238281 279.054688 481.75 278.835938 481.285156 278.609375 C 480.816406 278.386719 480.339844 278.140625 479.859375 277.878906 C 479.378906 277.621094 478.917969 277.355469 478.476562 277.085938 L 478.4375 277.058594 C 477.964844 276.769531 477.527344 276.492188 477.132812 276.226562 C 476.777344 275.984375 476.40625 275.71875 476.027344 275.4375 C 475.683594 275.183594 475.324219 274.90625 474.957031 274.613281 C 474.621094 274.347656 474.5625 273.855469 474.828125 273.519531 C 475.097656 273.179688 475.585938 273.121094 475.925781 273.390625 C 476.25 273.644531 476.589844 273.910156 476.957031 274.179688 C 477.28125 274.421875 477.632812 274.671875 478.007812 274.925781 C 478.445312 275.222656 478.859375 275.488281 479.246094 275.726562 L 479.292969 275.75 C 479.730469 276.019531 480.171875 276.269531 480.605469 276.507812 C 481.039062 276.742188 481.492188 276.972656 481.964844 277.203125 C 482.4375 277.429688 482.902344 277.640625 483.355469 277.832031 C 483.804688 278.023438 484.273438 278.207031 484.753906 278.382812 L 484.792969 278.394531 C 485.273438 278.574219 485.761719 278.738281 486.25 278.886719 C 486.769531 279.050781 487.269531 279.191406 487.746094 279.316406 C 488.238281 279.441406 488.746094 279.558594 489.265625 279.664062 C 489.75 279.765625 490.269531 279.855469 490.820312 279.941406 C 491.246094 280.003906 491.65625 280.0625 492.050781 280.105469 L 489.902344 271.839844 C 489.824219 271.574219 489.890625 271.273438 490.105469 271.0625 L 494.621094 266.621094 L 485.144531 257.253906 C 484.835938 256.949219 484.832031 256.453125 485.136719 256.144531 C 485.441406 255.835938 485.9375 255.832031 486.246094 256.136719 L 495.730469 265.515625 L 500.566406 260.683594 C 500.871094 260.375 501.367188 260.375 501.675781 260.683594 C 501.980469 260.988281 501.980469 261.484375 501.675781 261.789062 L 496.847656 266.621094 L 501.363281 271.0625 C 501.554688 271.253906 501.644531 271.535156 501.574219 271.816406 L 496.492188 291.34375 C 496.425781 291.613281 496.21875 291.839844 495.929688 291.914062 C 495.511719 292.023438 495.085938 291.773438 494.976562 291.355469 Z M 499.019531 215.953125 C 499.585938 216.011719 500.125 216.078125 500.632812 216.15625 C 501.152344 216.238281 501.699219 216.335938 502.269531 216.453125 C 502.792969 216.558594 503.324219 216.683594 503.859375 216.820312 C 504.417969 216.960938 504.941406 217.109375 505.4375 217.265625 C 505.941406 217.421875 506.453125 217.59375 506.964844 217.78125 C 507.460938 217.964844 507.964844 218.164062 508.472656 218.375 C 508.980469 218.59375 509.46875 218.8125 509.933594 219.035156 C 510.402344 219.261719 510.878906 219.507812 511.363281 219.769531 C 511.820312 220.019531 512.28125 220.28125 512.742188 220.5625 C 513.230469 220.859375 513.679688 221.148438 514.085938 221.421875 C 514.390625 221.628906 514.695312 221.839844 515.003906 222.0625 C 515.277344 222.265625 515.578125 222.488281 515.902344 222.742188 C 516.242188 223.007812 516.300781 223.5 516.035156 223.839844 C 515.769531 224.179688 515.277344 224.238281 514.9375 223.972656 C 514.6875 223.777344 514.398438 223.5625 514.082031 223.332031 C 513.800781 223.128906 513.507812 222.921875 513.210938 222.71875 C 512.757812 222.414062 512.332031 222.140625 511.933594 221.898438 C 511.507812 221.640625 511.070312 221.386719 510.613281 221.140625 C 510.179688 220.90625 509.726562 220.671875 509.253906 220.445312 C 508.78125 220.21875 508.320312 220.007812 507.863281 219.816406 C 507.402344 219.621094 506.925781 219.433594 506.433594 219.253906 C 505.960938 219.082031 505.472656 218.914062 504.972656 218.757812 C 504.449219 218.597656 503.949219 218.453125 503.472656 218.332031 C 502.980469 218.207031 502.472656 218.089844 501.957031 217.980469 C 501.46875 217.882812 500.949219 217.789062 500.398438 217.707031 C 500.070312 217.65625 499.75 217.613281 499.441406 217.574219 L 501.582031 225.804688 C 501.660156 226.074219 501.59375 226.375 501.378906 226.585938 L 496.859375 231.027344 L 507.191406 241.359375 C 507.496094 241.664062 507.496094 242.160156 507.191406 242.46875 C 506.886719 242.773438 506.390625 242.773438 506.082031 242.46875 L 495.75 232.132812 L 490.917969 236.964844 C 490.613281 237.269531 490.117188 237.269531 489.808594 236.964844 C 489.503906 236.660156 489.503906 236.164062 489.808594 235.855469 L 494.636719 231.027344 L 490.121094 226.585938 C 489.929688 226.394531 489.839844 226.109375 489.910156 225.832031 L 494.992188 206.300781 C 495.058594 206.03125 495.265625 205.808594 495.554688 205.734375 C 495.972656 205.625 496.398438 205.875 496.507812 206.292969 Z M 517.867188 226.566406 C 517.855469 226.550781 517.839844 226.535156 517.828125 226.519531 L 510.238281 230.652344 L 509.417969 235.1875 L 513.902344 234.40625 L 518.074219 226.773438 Z M 495.734375 267.71875 L 491.523438 271.863281 L 495.734375 288.054688 L 499.945312 271.859375 Z M 482.078125 235.078125 L 481.296875 230.589844 L 473.113281 226.121094 L 477.542969 234.257812 Z M 476.066406 248.976562 L 467.722656 244.734375 L 452.902344 248.976562 L 467.722656 253.222656 Z M 482.183594 262.65625 L 477.699219 263.4375 L 473.226562 271.621094 L 481.363281 267.191406 Z M 509.546875 262.765625 L 510.328125 267.253906 L 518.511719 271.722656 L 514.082031 263.585938 Z M 495.75 229.929688 L 499.960938 225.785156 L 495.75 209.59375 L 491.539062 225.785156 Z M 523.5 244.734375 L 515.152344 248.976562 L 523.5 253.222656 L 538.320312 248.976562 Z M 523.5 244.734375 "/><path class="lt" d="M 375.972656 344.121094 L 382.582031 344.121094 L 411.695312 380.414062 L 411.695312 344.121094 L 413.410156 344.121094 L 413.410156 388.613281 L 410.359375 388.613281 L 377.6875 348.125 L 377.6875 388.613281 L 375.972656 388.613281 Z M 375.972656 344.121094 "/><path class="lt" d="M 442.328125 389.25 C 436.183594 389.25 431.554688 387.734375 428.441406 384.703125 C 425.324219 381.675781 423.769531 377.152344 423.769531 371.132812 L 423.769531 344.121094 L 430.632812 344.121094 L 430.632812 371.832031 C 430.632812 376.875 431.722656 380.65625 433.90625 383.179688 C 436.089844 385.699219 439.257812 386.960938 443.410156 386.960938 C 452.773438 386.960938 457.457031 381.746094 457.457031 371.324219 L 457.457031 355.570312 L 459.363281 355.570312 L 459.363281 371.261719 C 459.363281 383.253906 453.683594 389.25 442.328125 389.25 "/><path class="lt" d="M 471.984375 345.835938 L 443.011719 345.835938 L 443.011719 344.121094 L 494.292969 344.121094 L 494.292969 345.835938 L 478.847656 345.835938 L 478.847656 388.613281 L 471.984375 388.613281 Z M 471.984375 345.835938 "/><path class="lt" d="M 501.667969 344.121094 L 521.117188 344.121094 C 526.878906 344.121094 531.382812 345.242188 534.621094 347.488281 C 537.863281 349.734375 539.484375 352.847656 539.484375 356.832031 C 539.484375 360.179688 538.308594 362.933594 535.957031 365.09375 C 533.605469 367.257812 530.289062 368.632812 526.011719 369.226562 L 538.277344 388.613281 L 530.714844 388.613281 L 518.753906 369.726562 L 518.753906 368.019531 L 521.117188 368.019531 C 524.929688 368.019531 527.746094 367.117188 529.570312 365.316406 C 531.390625 363.515625 532.300781 360.6875 532.300781 356.832031 C 532.300781 352.976562 531.390625 350.148438 529.570312 348.347656 C 527.746094 346.546875 524.929688 345.644531 521.117188 345.644531 L 508.53125 345.644531 L 508.53125 388.613281 L 501.667969 388.613281 Z M 501.667969 344.121094 "/><path class="lt" d="M 549.207031 344.121094 L 556.074219 344.121094 L 556.074219 388.613281 L 549.207031 388.613281 Z M 549.207031 344.121094 "/><path class="lt" d="M 589.824219 389.25 C 585.5 389.25 581.402344 388.359375 577.523438 386.578125 C 573.644531 384.800781 570.511719 382.183594 568.117188 378.730469 C 565.722656 375.273438 564.523438 371.175781 564.523438 366.429688 C 564.523438 361.683594 565.722656 357.574219 568.117188 354.097656 C 570.511719 350.625 573.65625 347.984375 577.554688 346.183594 C 581.453125 344.382812 585.5625 343.484375 589.886719 343.484375 C 594.25 343.484375 598.371094 344.382812 602.25 346.183594 C 606.125 347.984375 609.261719 350.625 611.65625 354.097656 C 614.050781 357.574219 615.246094 361.683594 615.246094 366.429688 C 615.246094 371.175781 614.050781 375.273438 611.65625 378.730469 C 609.261719 382.183594 606.117188 384.800781 602.21875 386.578125 C 598.320312 388.359375 594.1875 389.25 589.824219 389.25 Z M 589.886719 387.53125 C 593.402344 387.53125 596.539062 386.632812 599.292969 384.832031 C 602.046875 383.03125 604.199219 380.53125 605.746094 377.332031 C 607.292969 374.132812 608.066406 370.496094 608.066406 366.429688 C 608.066406 362.402344 607.28125 358.769531 605.714844 355.527344 C 604.144531 352.285156 601.972656 349.753906 599.199219 347.933594 C 596.421875 346.109375 593.320312 345.199219 589.886719 345.199219 C 586.453125 345.199219 583.351562 346.109375 580.574219 347.933594 C 577.796875 349.753906 575.625 352.285156 574.058594 355.527344 C 572.492188 358.769531 571.707031 362.402344 571.707031 366.429688 C 571.707031 370.496094 572.480469 374.132812 574.027344 377.332031 C 575.574219 380.53125 577.734375 383.03125 580.511719 384.832031 C 583.285156 386.632812 586.410156 387.53125 589.886719 387.53125 "/><path id="lg-c" d="M 431.355469 329.222656 C 433.253906 329.222656 434.464844 328.535156 435.5 327.410156 L 434.347656 326.242188 C 433.472656 327.058594 432.652344 327.554688 431.414062 327.554688 C 429.457031 327.554688 428.039062 325.933594 428.039062 323.933594 L 428.039062 323.90625 C 428.039062 321.90625 429.472656 320.3125 431.398438 320.3125 C 432.582031 320.3125 433.441406 320.808594 434.273438 321.570312 L 435.429688 320.238281 C 434.449219 319.304688 433.3125 318.648438 431.414062 318.648438 C 428.332031 318.648438 426.15625 321.027344 426.15625 323.933594 L 426.15625 323.964844 C 426.15625 326.898438 428.375 329.222656 431.355469 329.222656 Z M 450.28125 329.046875 L 457.449219 329.046875 L 457.449219 327.410156 L 452.074219 327.410156 L 452.074219 318.824219 L 450.28125 318.824219 Z M 472.285156 329.046875 L 474.082031 329.046875 L 474.082031 318.824219 L 472.285156 318.824219 Z M 472.492188 317.976562 L 473.863281 317.976562 L 475.734375 316.558594 L 474.128906 315.859375 Z M 489.695312 329.046875 L 491.460938 329.046875 L 491.460938 321.773438 L 497.097656 329.046875 L 498.601562 329.046875 L 498.601562 318.824219 L 496.835938 318.824219 L 496.835938 325.890625 L 491.359375 318.824219 L 489.695312 318.824219 Z M 514.210938 329.046875 L 516.007812 329.046875 L 516.007812 318.824219 L 514.210938 318.824219 Z M 536.367188 329.222656 C 538.265625 329.222656 539.476562 328.535156 540.511719 327.410156 L 539.359375 326.242188 C 538.484375 327.058594 537.664062 327.554688 536.425781 327.554688 C 534.46875 327.554688 533.050781 325.933594 533.050781 323.933594 L 533.050781 323.90625 C 533.050781 321.90625 534.480469 320.3125 536.410156 320.3125 C 537.59375 320.3125 538.453125 320.808594 539.285156 321.570312 L 540.441406 320.238281 C 539.460938 319.304688 538.324219 318.648438 536.425781 318.648438 C 533.34375 318.648438 531.167969 321.027344 531.167969 323.933594 L 531.167969 323.964844 C 531.167969 326.898438 533.386719 329.222656 536.367188 329.222656 Z M 554.398438 329.046875 L 556.242188 329.046875 L 557.292969 326.578125 L 562.125 326.578125 L 563.164062 329.046875 L 565.058594 329.046875 L 560.5625 318.75 L 558.898438 318.75 Z M 557.949219 324.984375 L 559.703125 320.898438 L 561.46875 324.984375 Z M 557.949219 324.984375 "/></svg>
+    <div class="cap">Um N que aponta o caminho</div>
+  </div>
+</section>
+
+<section class="dark say" id="agora"><p class="h" data-r>A partir de agora quem fala com você é a sua marca.</p><small data-r>Analise com calma e aproveite...</small></section>
+
+<section class="shots" id="marca" style="padding-top:0">
+  <div class="shot" data-r style="margin-top:0"><div class="frame"><img loading="lazy" decoding="async" src="hd/p08.jpg" srcset="hd/p08-m.jpg 2756w, hd/p08.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="A bússola"></div></div>
+  <div class="wrap" style="margin-top:clamp(50px,7vw,100px)"><div class="cap" data-r>O logotipo</div><h2 data-r>O símbolo e suas versões.</h2></div>
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p09.jpg" srcset="hd/p09-m.jpg 2756w, hd/p09.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Versão horizontal 1"></div><figcaption><span>01</span>Versão horizontal</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p10.jpg" srcset="hd/p10-m.jpg 2756w, hd/p10.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Horizontal negativa 2"></div><figcaption><span>02</span>Horizontal negativa</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p11.jpg" srcset="hd/p11-m.jpg 2756w, hd/p11.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Horizontal sobre marfim 3"></div><figcaption><span>03</span>Horizontal sobre marfim</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p12.jpg" srcset="hd/p12-m.jpg 2756w, hd/p12.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Vertical negativa 4"></div><figcaption><span>04</span>Vertical negativa</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p13.jpg" srcset="hd/p13-m.jpg 2756w, hd/p13.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Vertical 5"></div><figcaption><span>05</span>Vertical</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p14.jpg" srcset="hd/p14-m.jpg 2756w, hd/p14.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Símbolo negativo 6"></div><figcaption><span>06</span>Símbolo negativo</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p15.jpg" srcset="hd/p15-m.jpg 2756w, hd/p15.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Padrão marfim 7"></div><figcaption><span>07</span>Padrão marfim</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p16.jpg" srcset="hd/p16-m.jpg 2756w, hd/p16.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Padrão bordô 8"></div><figcaption><span>08</span>Padrão bordô</figcaption></figure>
+
+</section>
+
+<section class="build" id="grade">
+  <div class="stick">
+    <svg class="gsvg" id="gs" viewBox="433.65 186.80 124 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g id="g1"><line class="gl a" pathLength="1" x1="433.65" y1="248.80" x2="557.65" y2="248.80"/><line class="gl a" pathLength="1" x1="495.65" y1="186.80" x2="495.65" y2="310.80"/></g><g id="g2"><circle class="gc" pathLength="1" cx="495.65" cy="248.8" r="18"/><circle class="gc" pathLength="1" cx="495.65" cy="248.8" r="32.4"/><circle class="gc" pathLength="1" cx="495.65" cy="248.8" r="43.1"/><circle class="gc" pathLength="1" cx="495.65" cy="248.8" r="46.3"/></g><g id="g3"><line class="gl d" pathLength="1" x1="433.65" y1="186.80" x2="557.65" y2="310.80"/><line class="gl d" pathLength="1" x1="433.65" y1="310.80" x2="557.65" y2="186.80"/></g><g id="g4"><line class="gl o" pathLength="1" x1="433.65" y1="236.10" x2="557.65" y2="236.10"/><line class="gl o" pathLength="1" x1="482.95" y1="186.80" x2="482.95" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="261.50" x2="557.65" y2="261.50"/><line class="gl o" pathLength="1" x1="508.35" y1="186.80" x2="508.35" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="230.10" x2="557.65" y2="230.10"/><line class="gl o" pathLength="1" x1="476.95" y1="186.80" x2="476.95" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="267.50" x2="557.65" y2="267.50"/><line class="gl o" pathLength="1" x1="514.35" y1="186.80" x2="514.35" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="216.40" x2="557.65" y2="216.40"/><line class="gl o" pathLength="1" x1="463.25" y1="186.80" x2="463.25" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="281.20" x2="557.65" y2="281.20"/><line class="gl o" pathLength="1" x1="528.05" y1="186.80" x2="528.05" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="205.70" x2="557.65" y2="205.70"/><line class="gl o" pathLength="1" x1="452.55" y1="186.80" x2="452.55" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="291.90" x2="557.65" y2="291.90"/><line class="gl o" pathLength="1" x1="538.75" y1="186.80" x2="538.75" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="202.50" x2="557.65" y2="202.50"/><line class="gl o" pathLength="1" x1="449.35" y1="186.80" x2="449.35" y2="310.80"/><line class="gl o" pathLength="1" x1="433.65" y1="295.10" x2="557.65" y2="295.10"/><line class="gl o" pathLength="1" x1="541.95" y1="186.80" x2="541.95" y2="310.80"/></g><path id="gi" d="M 513.234375 248.191406 L 523.0625 243.199219 C 523.25 243.101562 523.457031 243.089844 523.644531 243.148438 L 541.378906 248.222656 C 541.792969 248.34375 542.035156 248.777344 541.917969 249.191406 C 541.839844 249.460938 541.628906 249.660156 541.378906 249.730469 L 528.328125 253.464844 C 528.289062 253.761719 528.246094 254.046875 528.199219 254.320312 C 528.136719 254.691406 528.066406 255.078125 527.980469 255.480469 C 527.875 256.007812 527.75 256.539062 527.613281 257.074219 C 527.472656 257.632812 527.320312 258.15625 527.167969 258.652344 C 527.007812 259.167969 526.835938 259.679688 526.652344 260.179688 L 526.636719 260.21875 C 526.457031 260.703125 526.265625 261.191406 526.054688 261.683594 C 525.839844 262.195312 525.621094 262.683594 525.398438 263.148438 C 525.171875 263.617188 524.925781 264.09375 524.664062 264.574219 C 524.40625 265.050781 524.140625 265.515625 523.871094 265.957031 L 523.84375 265.996094 C 523.558594 266.46875 523.277344 266.90625 523.011719 267.300781 C 522.84375 267.550781 522.644531 267.835938 522.414062 268.152344 C 522.203125 268.445312 521.992188 268.726562 521.785156 268.992188 C 521.523438 269.332031 521.03125 269.398438 520.691406 269.132812 C 520.347656 268.871094 520.285156 268.378906 520.550781 268.035156 C 520.761719 267.765625 520.960938 267.5 521.144531 267.238281 C 521.3125 267.007812 521.503906 266.734375 521.710938 266.425781 C 522.007812 265.988281 522.273438 265.574219 522.511719 265.1875 L 522.535156 265.140625 C 522.804688 264.699219 523.058594 264.261719 523.292969 263.828125 C 523.527344 263.394531 523.761719 262.941406 523.988281 262.46875 C 524.214844 261.996094 524.425781 261.53125 524.617188 261.078125 C 524.808594 260.628906 524.992188 260.160156 525.167969 259.679688 L 525.179688 259.640625 C 525.359375 259.160156 525.523438 258.671875 525.675781 258.183594 C 525.835938 257.664062 525.980469 257.164062 526.101562 256.6875 C 526.226562 256.195312 526.34375 255.6875 526.453125 255.167969 C 526.523438 254.824219 526.589844 254.453125 526.65625 254.0625 L 526.675781 253.941406 L 523.632812 254.8125 C 523.433594 254.867188 523.234375 254.84375 523.0625 254.757812 L 513.234375 249.761719 L 509.21875 249.761719 L 509.21875 261.121094 L 514.71875 262.113281 C 514.945312 262.152344 515.15625 262.292969 515.277344 262.511719 L 521.152344 273.308594 C 521.273438 273.53125 521.28125 273.8125 521.152344 274.054688 C 520.945312 274.433594 520.46875 274.574219 520.089844 274.367188 L 517.933594 273.1875 C 517.765625 273.34375 517.601562 273.492188 517.445312 273.628906 C 517.210938 273.835938 516.9375 274.066406 516.628906 274.324219 C 516.222656 274.65625 515.808594 274.984375 515.378906 275.300781 L 515.378906 275.304688 C 514.960938 275.621094 514.527344 275.925781 514.085938 276.226562 C 513.679688 276.5 513.230469 276.785156 512.742188 277.082031 C 512.28125 277.363281 511.820312 277.628906 511.363281 277.878906 C 510.878906 278.140625 510.402344 278.386719 509.933594 278.609375 C 509.46875 278.835938 508.980469 279.054688 508.472656 279.269531 C 507.953125 279.488281 507.449219 279.6875 506.96875 279.867188 L 506.929688 279.878906 C 506.425781 280.0625 505.929688 280.230469 505.4375 280.382812 L 505.402344 280.394531 C 504.90625 280.546875 504.394531 280.691406 503.855469 280.828125 C 503.324219 280.964844 502.792969 281.089844 502.269531 281.195312 C 501.84375 281.28125 501.433594 281.007812 501.347656 280.585938 C 501.261719 280.164062 501.53125 279.75 501.957031 279.664062 C 502.472656 279.558594 502.980469 279.441406 503.472656 279.316406 C 503.949219 279.195312 504.4375 279.054688 504.9375 278.898438 L 504.972656 278.886719 C 505.457031 278.738281 505.933594 278.578125 506.390625 278.410156 L 506.429688 278.394531 C 506.9375 278.207031 507.417969 278.019531 507.863281 277.832031 C 508.316406 277.640625 508.78125 277.429688 509.253906 277.203125 C 509.726562 276.972656 510.179688 276.742188 510.613281 276.507812 C 511.070312 276.257812 511.507812 276.007812 511.933594 275.75 C 512.332031 275.507812 512.757812 275.230469 513.210938 274.925781 C 513.625 274.644531 514.039062 274.351562 514.441406 274.050781 L 514.445312 274.050781 C 514.847656 273.75 515.242188 273.4375 515.636719 273.117188 C 515.863281 272.929688 516.121094 272.707031 516.410156 272.453125 L 516.476562 272.394531 L 509.292969 268.46875 C 509.066406 268.363281 508.894531 268.152344 508.847656 267.886719 L 507.855469 262.191406 L 483.847656 238.183594 L 483.847656 261.335938 C 483.921875 261.480469 483.953125 261.65625 483.921875 261.828125 L 482.835938 267.828125 C 482.796875 268.054688 482.660156 268.265625 482.4375 268.386719 L 471.644531 274.261719 C 471.417969 274.382812 471.136719 274.390625 470.898438 274.261719 C 470.519531 274.054688 470.378906 273.578125 470.585938 273.199219 L 471.535156 271.460938 C 471.320312 271.234375 471.101562 270.992188 470.875 270.734375 C 470.613281 270.441406 470.359375 270.140625 470.109375 269.84375 C 469.777344 269.4375 469.449219 269.019531 469.132812 268.59375 L 469.128906 268.59375 C 468.8125 268.171875 468.503906 267.742188 468.207031 267.300781 C 467.933594 266.894531 467.644531 266.445312 467.347656 265.957031 C 467.070312 265.496094 466.804688 265.035156 466.554688 264.574219 C 466.292969 264.09375 466.046875 263.617188 465.824219 263.148438 C 465.597656 262.683594 465.378906 262.195312 465.164062 261.683594 C 464.941406 261.164062 464.746094 260.664062 464.566406 260.183594 L 464.554688 260.140625 C 464.371094 259.640625 464.203125 259.144531 464.050781 258.652344 L 464.039062 258.613281 C 463.886719 258.121094 463.742188 257.605469 463.605469 257.070312 C 463.46875 256.539062 463.34375 256.007812 463.238281 255.480469 C 463.152344 255.058594 463.421875 254.644531 463.847656 254.558594 C 464.269531 254.472656 464.683594 254.746094 464.769531 255.167969 C 464.875 255.6875 464.992188 256.191406 465.117188 256.6875 C 465.238281 257.164062 465.378906 257.652344 465.535156 258.152344 L 465.542969 258.183594 C 465.695312 258.671875 465.855469 259.148438 466.023438 259.605469 L 466.039062 259.644531 C 466.222656 260.152344 466.414062 260.628906 466.601562 261.078125 C 466.792969 261.53125 467.003906 261.996094 467.230469 262.46875 C 467.460938 262.941406 467.691406 263.394531 467.925781 263.828125 C 468.175781 264.28125 468.425781 264.722656 468.683594 265.148438 C 468.925781 265.546875 469.199219 265.972656 469.507812 266.425781 C 469.789062 266.839844 470.078125 267.25 470.382812 267.65625 L 470.382812 267.660156 C 470.683594 268.058594 470.996094 268.457031 471.316406 268.851562 C 471.558594 269.140625 471.800781 269.421875 472.042969 269.699219 C 472.136719 269.800781 472.230469 269.90625 472.324219 270.011719 L 476.484375 262.402344 C 476.585938 262.175781 476.796875 262.003906 477.0625 261.957031 L 482.277344 261.050781 L 482.277344 249.761719 L 477.984375 249.761719 L 468.15625 254.757812 C 467.988281 254.84375 467.785156 254.867188 467.585938 254.8125 L 449.839844 249.730469 C 449.589844 249.660156 449.378906 249.460938 449.300781 249.191406 C 449.183594 248.777344 449.425781 248.34375 449.839844 248.222656 L 462.84375 244.5 C 462.886719 244.183594 462.933594 243.851562 462.992188 243.511719 C 463.0625 243.058594 463.144531 242.613281 463.238281 242.164062 C 463.34375 241.640625 463.46875 241.105469 463.605469 240.574219 C 463.746094 240.015625 463.898438 239.488281 464.050781 238.996094 L 464.0625 238.964844 C 464.21875 238.457031 464.386719 237.960938 464.566406 237.46875 C 464.75 236.972656 464.949219 236.46875 465.164062 235.960938 C 465.378906 235.453125 465.597656 234.964844 465.824219 234.5 C 466.046875 234.03125 466.292969 233.554688 466.554688 233.070312 C 466.804688 232.613281 467.070312 232.152344 467.347656 231.691406 C 467.644531 231.203125 467.933594 230.753906 468.207031 230.347656 C 468.503906 229.90625 468.8125 229.472656 469.128906 229.050781 C 469.425781 228.652344 469.753906 228.238281 470.109375 227.804688 C 470.382812 227.472656 470.878906 227.425781 471.210938 227.699219 C 471.542969 227.972656 471.589844 228.464844 471.316406 228.796875 C 471.015625 229.164062 470.703125 229.5625 470.382812 229.988281 C 470.078125 230.394531 469.789062 230.808594 469.507812 231.222656 C 469.199219 231.675781 468.925781 232.101562 468.683594 232.5 C 468.425781 232.925781 468.171875 233.363281 467.925781 233.820312 C 467.691406 234.253906 467.460938 234.707031 467.230469 235.179688 C 467.003906 235.652344 466.792969 236.113281 466.601562 236.570312 C 466.40625 237.03125 466.21875 237.507812 466.039062 238.003906 C 465.863281 238.472656 465.703125 238.949219 465.554688 239.429688 L 465.542969 239.460938 C 465.382812 239.984375 465.238281 240.480469 465.117188 240.957031 C 464.992188 241.453125 464.875 241.957031 464.769531 242.476562 C 464.683594 242.898438 464.605469 243.328125 464.535156 243.757812 L 464.492188 244.027344 L 467.574219 243.148438 C 467.761719 243.089844 467.96875 243.101562 468.15625 243.199219 L 477.984375 248.191406 L 482.277344 248.191406 L 482.277344 236.699219 L 476.90625 235.730469 C 476.679688 235.691406 476.46875 235.550781 476.347656 235.332031 L 470.472656 224.539062 C 470.351562 224.3125 470.34375 224.03125 470.472656 223.789062 C 470.679688 223.410156 471.15625 223.269531 471.535156 223.476562 L 473.304688 224.445312 C 473.472656 224.289062 473.648438 224.128906 473.835938 223.964844 C 474.082031 223.75 474.335938 223.535156 474.589844 223.324219 C 475.023438 222.96875 475.441406 222.640625 475.839844 222.34375 L 475.890625 222.304688 C 476.320312 221.984375 476.738281 221.691406 477.132812 221.421875 C 477.539062 221.148438 477.988281 220.859375 478.480469 220.5625 C 478.941406 220.28125 479.398438 220.019531 479.859375 219.769531 C 480.339844 219.507812 480.816406 219.261719 481.285156 219.035156 C 481.75 218.8125 482.238281 218.59375 482.75 218.375 C 483.253906 218.164062 483.753906 217.964844 484.253906 217.78125 C 484.753906 217.597656 485.265625 217.425781 485.78125 217.265625 C 486.277344 217.109375 486.800781 216.960938 487.359375 216.820312 C 487.894531 216.679688 488.425781 216.558594 488.949219 216.453125 C 489.375 216.363281 489.785156 216.636719 489.871094 217.058594 C 489.960938 217.484375 489.6875 217.894531 489.265625 217.980469 C 488.746094 218.089844 488.238281 218.203125 487.746094 218.332031 C 487.269531 218.453125 486.769531 218.597656 486.246094 218.757812 C 485.761719 218.910156 485.273438 219.074219 484.792969 219.25 L 484.789062 219.25 C 484.292969 219.433594 483.816406 219.621094 483.355469 219.816406 C 482.902344 220.007812 482.4375 220.21875 481.964844 220.445312 C 481.492188 220.671875 481.039062 220.90625 480.605469 221.140625 C 480.152344 221.386719 479.710938 221.640625 479.289062 221.898438 C 478.886719 222.140625 478.460938 222.414062 478.007812 222.71875 C 477.582031 223.007812 477.1875 223.289062 476.824219 223.558594 L 476.777344 223.597656 C 476.347656 223.917969 475.949219 224.230469 475.582031 224.53125 C 475.34375 224.730469 475.105469 224.933594 474.867188 225.140625 L 474.757812 225.238281 L 482.332031 229.375 C 482.558594 229.480469 482.730469 229.691406 482.777344 229.957031 L 483.816406 235.914062 L 483.816406 235.9375 L 507.652344 259.769531 L 507.652344 236.289062 C 507.652344 236.234375 507.65625 236.183594 507.667969 236.132812 C 507.667969 236.09375 507.671875 236.054688 507.679688 236.015625 L 508.765625 230.019531 C 508.800781 229.789062 508.941406 229.578125 509.160156 229.457031 L 519.957031 223.582031 C 520.183594 223.460938 520.460938 223.453125 520.703125 223.582031 C 521.082031 223.789062 521.222656 224.265625 521.015625 224.644531 L 519.992188 226.519531 L 520.070312 226.605469 C 520.410156 226.980469 520.757812 227.382812 521.109375 227.804688 C 521.464844 228.238281 521.792969 228.65625 522.09375 229.054688 C 522.40625 229.476562 522.714844 229.90625 523.011719 230.347656 C 523.285156 230.753906 523.574219 231.203125 523.871094 231.691406 C 524.148438 232.152344 524.414062 232.613281 524.664062 233.070312 C 524.925781 233.554688 525.171875 234.03125 525.398438 234.5 C 525.621094 234.96875 525.839844 235.453125 526.054688 235.960938 C 526.277344 236.480469 526.472656 236.984375 526.652344 237.464844 C 526.835938 237.96875 527.007812 238.476562 527.167969 238.996094 C 527.320312 239.488281 527.472656 240.015625 527.613281 240.574219 C 527.75 241.105469 527.875 241.636719 527.980469 242.164062 C 528.066406 242.589844 527.796875 243 527.371094 243.085938 C 526.949219 243.171875 526.539062 242.902344 526.453125 242.476562 C 526.34375 241.957031 526.226562 241.453125 526.101562 240.957031 C 525.980469 240.480469 525.835938 239.980469 525.675781 239.460938 C 525.523438 238.972656 525.359375 238.488281 525.179688 238.003906 C 524.996094 237.496094 524.804688 237.015625 524.617188 236.570312 C 524.425781 236.117188 524.214844 235.652344 523.988281 235.179688 C 523.761719 234.707031 523.527344 234.253906 523.292969 233.820312 C 523.046875 233.363281 522.792969 232.925781 522.535156 232.5 C 522.292969 232.101562 522.019531 231.675781 521.710938 231.222656 C 521.433594 230.808594 521.140625 230.398438 520.835938 229.992188 C 520.515625 229.5625 520.203125 229.164062 519.902344 228.796875 C 519.679688 228.527344 519.445312 228.253906 519.195312 227.976562 L 515.117188 235.441406 C 515.011719 235.667969 514.804688 235.839844 514.539062 235.886719 L 509.21875 236.8125 L 509.21875 248.191406 Z M 492.464844 281.6875 C 492.390625 281.699219 492.3125 281.707031 492.234375 281.699219 C 491.652344 281.640625 491.105469 281.570312 490.585938 281.492188 C 490.066406 281.410156 489.519531 281.3125 488.949219 281.195312 C 488.425781 281.089844 487.890625 280.964844 487.359375 280.828125 C 486.800781 280.683594 486.277344 280.535156 485.78125 280.382812 C 485.265625 280.222656 484.753906 280.050781 484.253906 279.867188 L 484.214844 279.851562 C 483.730469 279.671875 483.242188 279.480469 482.75 279.269531 C 482.238281 279.054688 481.75 278.835938 481.285156 278.609375 C 480.816406 278.386719 480.339844 278.140625 479.859375 277.878906 C 479.378906 277.621094 478.917969 277.355469 478.476562 277.085938 L 478.4375 277.058594 C 477.964844 276.769531 477.527344 276.492188 477.132812 276.226562 C 476.777344 275.984375 476.40625 275.71875 476.027344 275.4375 C 475.683594 275.183594 475.324219 274.90625 474.957031 274.613281 C 474.621094 274.347656 474.5625 273.855469 474.828125 273.519531 C 475.097656 273.179688 475.585938 273.121094 475.925781 273.390625 C 476.25 273.644531 476.589844 273.910156 476.957031 274.179688 C 477.28125 274.421875 477.632812 274.671875 478.007812 274.925781 C 478.445312 275.222656 478.859375 275.488281 479.246094 275.726562 L 479.292969 275.75 C 479.730469 276.019531 480.171875 276.269531 480.605469 276.507812 C 481.039062 276.742188 481.492188 276.972656 481.964844 277.203125 C 482.4375 277.429688 482.902344 277.640625 483.355469 277.832031 C 483.804688 278.023438 484.273438 278.207031 484.753906 278.382812 L 484.792969 278.394531 C 485.273438 278.574219 485.761719 278.738281 486.25 278.886719 C 486.769531 279.050781 487.269531 279.191406 487.746094 279.316406 C 488.238281 279.441406 488.746094 279.558594 489.265625 279.664062 C 489.75 279.765625 490.269531 279.855469 490.820312 279.941406 C 491.246094 280.003906 491.65625 280.0625 492.050781 280.105469 L 489.902344 271.839844 C 489.824219 271.574219 489.890625 271.273438 490.105469 271.0625 L 494.621094 266.621094 L 485.144531 257.253906 C 484.835938 256.949219 484.832031 256.453125 485.136719 256.144531 C 485.441406 255.835938 485.9375 255.832031 486.246094 256.136719 L 495.730469 265.515625 L 500.566406 260.683594 C 500.871094 260.375 501.367188 260.375 501.675781 260.683594 C 501.980469 260.988281 501.980469 261.484375 501.675781 261.789062 L 496.847656 266.621094 L 501.363281 271.0625 C 501.554688 271.253906 501.644531 271.535156 501.574219 271.816406 L 496.492188 291.34375 C 496.425781 291.613281 496.21875 291.839844 495.929688 291.914062 C 495.511719 292.023438 495.085938 291.773438 494.976562 291.355469 Z M 499.019531 215.953125 C 499.585938 216.011719 500.125 216.078125 500.632812 216.15625 C 501.152344 216.238281 501.699219 216.335938 502.269531 216.453125 C 502.792969 216.558594 503.324219 216.683594 503.859375 216.820312 C 504.417969 216.960938 504.941406 217.109375 505.4375 217.265625 C 505.941406 217.421875 506.453125 217.59375 506.964844 217.78125 C 507.460938 217.964844 507.964844 218.164062 508.472656 218.375 C 508.980469 218.59375 509.46875 218.8125 509.933594 219.035156 C 510.402344 219.261719 510.878906 219.507812 511.363281 219.769531 C 511.820312 220.019531 512.28125 220.28125 512.742188 220.5625 C 513.230469 220.859375 513.679688 221.148438 514.085938 221.421875 C 514.390625 221.628906 514.695312 221.839844 515.003906 222.0625 C 515.277344 222.265625 515.578125 222.488281 515.902344 222.742188 C 516.242188 223.007812 516.300781 223.5 516.035156 223.839844 C 515.769531 224.179688 515.277344 224.238281 514.9375 223.972656 C 514.6875 223.777344 514.398438 223.5625 514.082031 223.332031 C 513.800781 223.128906 513.507812 222.921875 513.210938 222.71875 C 512.757812 222.414062 512.332031 222.140625 511.933594 221.898438 C 511.507812 221.640625 511.070312 221.386719 510.613281 221.140625 C 510.179688 220.90625 509.726562 220.671875 509.253906 220.445312 C 508.78125 220.21875 508.320312 220.007812 507.863281 219.816406 C 507.402344 219.621094 506.925781 219.433594 506.433594 219.253906 C 505.960938 219.082031 505.472656 218.914062 504.972656 218.757812 C 504.449219 218.597656 503.949219 218.453125 503.472656 218.332031 C 502.980469 218.207031 502.472656 218.089844 501.957031 217.980469 C 501.46875 217.882812 500.949219 217.789062 500.398438 217.707031 C 500.070312 217.65625 499.75 217.613281 499.441406 217.574219 L 501.582031 225.804688 C 501.660156 226.074219 501.59375 226.375 501.378906 226.585938 L 496.859375 231.027344 L 507.191406 241.359375 C 507.496094 241.664062 507.496094 242.160156 507.191406 242.46875 C 506.886719 242.773438 506.390625 242.773438 506.082031 242.46875 L 495.75 232.132812 L 490.917969 236.964844 C 490.613281 237.269531 490.117188 237.269531 489.808594 236.964844 C 489.503906 236.660156 489.503906 236.164062 489.808594 235.855469 L 494.636719 231.027344 L 490.121094 226.585938 C 489.929688 226.394531 489.839844 226.109375 489.910156 225.832031 L 494.992188 206.300781 C 495.058594 206.03125 495.265625 205.808594 495.554688 205.734375 C 495.972656 205.625 496.398438 205.875 496.507812 206.292969 Z M 517.867188 226.566406 C 517.855469 226.550781 517.839844 226.535156 517.828125 226.519531 L 510.238281 230.652344 L 509.417969 235.1875 L 513.902344 234.40625 L 518.074219 226.773438 Z M 495.734375 267.71875 L 491.523438 271.863281 L 495.734375 288.054688 L 499.945312 271.859375 Z M 482.078125 235.078125 L 481.296875 230.589844 L 473.113281 226.121094 L 477.542969 234.257812 Z M 476.066406 248.976562 L 467.722656 244.734375 L 452.902344 248.976562 L 467.722656 253.222656 Z M 482.183594 262.65625 L 477.699219 263.4375 L 473.226562 271.621094 L 481.363281 267.191406 Z M 509.546875 262.765625 L 510.328125 267.253906 L 518.511719 271.722656 L 514.082031 263.585938 Z M 495.75 229.929688 L 499.960938 225.785156 L 495.75 209.59375 L 491.539062 225.785156 Z M 523.5 244.734375 L 515.152344 248.976562 L 523.5 253.222656 L 538.320312 248.976562 Z M 523.5 244.734375 "/></svg>
     <div>
       <div class="steps">
-        <div class="on" data-s="0"><div class="cap">01 · Grade</div><h3 class="serif">Tudo começa numa malha.</h3><p>Círculos e linhas na mesma proporção sustentam cada curva e cada corte do símbolo.</p></div>
-        <div data-s="1"><div class="cap">02 · O N</div><h3 class="serif">Primeiro, a letra.</h3><p>Hastes firmes, uma diagonal a 45° e arcos que acolhem. A base de tudo é o N.</p></div>
-        <div data-s="2"><div class="cap">03 · A folha</div><h3 class="serif">E ela nasce de dentro.</h3><p>Não foi acrescentada. Surgiu da mesma geometria que forma a letra.</p></div>
-        <div data-s="3"><div class="cap">04 · Forma final</div><h3 class="serif">Um N que brota.</h3><p>Estrutura e crescimento num só gesto. Esse é o símbolo da Nutrio.</p></div>
+        <div class="on"><div class="cap">01 · Eixos</div><h3>Tudo parte do centro.</h3><p>Do centro da rosa dos ventos saem os eixos norte, sul, leste e oeste. É dali que o símbolo se organiza.</p></div>
+        <div><div class="cap">02 · Círculos</div><h3>Círculos que seguram a forma.</h3><p>Quatro círculos concêntricos definem o anel, as pontas do compasso e o espaço do N central.</p></div>
+        <div><div class="cap">03 · Diagonais</div><h3>45 graus de equilíbrio.</h3><p>As diagonais guiam os pontos intermediários e o traço do N que atravessa o símbolo.</p></div>
+        <div><div class="cap">04 · Malha</div><h3>Cada linha tem uma razão.</h3><p>A malha ortogonal alinha hastes, pontas e espaçamentos, para que tudo se encaixe com precisão.</p></div>
+        <div><div class="cap">05 · Símbolo</div><h3>O N, em seu lugar.</h3><p>Construção, proporção e equilíbrio. Um símbolo pronto para qualquer tamanho.</p></div>
       </div>
-      <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
     </div>
   </div>
 </section>
 
-<section class="text" id="historia">
-  <div class="wrap">
-    <div class="grid2">
-      <div class="col">
-        <div class="cap" data-r>Clínica Nutrio</div>
-        <h3 class="serif" data-r>O ponto de partida</h3>
-        <p data-r>Na reunião de briefing combinamos uma regra: nada de folha. A folha virou o clichê da nutrição. Está em quase todo consultório, em quase todo cartão de visita, e de tanto aparecer deixou de dizer alguma coisa.</p>
-        <p data-r>Então começamos pela letra.</p>
-        <h3 class="serif" data-r>O que nasceu do N</h3>
-        <p data-r>Nos rabiscos, testando proporções, cortes e curvas, o N foi ganhando forma. Quando a diagonal cortou as hastes e os arcos se encontraram, apareceu um desenho que ninguém tinha colocado ali: no topo da letra, uma folha começava a brotar.</p>
-        <p data-r>Não acrescentamos a folha ao logo. Ela saiu de dentro da letra, da mesma geometria que forma o N. E essa é a ideia da Nutrio.</p>
-      </div>
-      <div class="col">
-        <h3 class="serif" data-r>O conceito: transformação que nasce de dentro</h3>
-        <p data-r>A Nutrio trabalha com a abordagem terapêutica do comportamento alimentar. Ela não começa pela dieta, pela proibição ou pela regra imposta de fora. O trabalho é entender a relação de cada pessoa com a comida, com o corpo e com as próprias escolhas.</p>
-        <p data-r>O símbolo conta a mesma história. A mudança não é colada por cima, ela germina de dentro. Primeiro vem uma estrutura firme, o N, e dela nasce o crescimento, a folha. Quando a base está bem construída, o resultado aparece naturalmente e dura.</p>
-        <h3 class="serif" data-r>A geometria do símbolo</h3>
-        <p data-r>As hastes verticais representam a base, o apoio e a constância. O processo da Nutrio é feito de acompanhamento e não de soluções rápidas. A diagonal a 45° é o movimento para cima, a evolução, o paciente avançando no seu próprio tempo. Os arcos trazem acolhimento. A folha no topo é o resultado: saúde, leveza, vida nova brotando.</p>
-        <h3 class="serif" data-r>Uma marca pronta para crescer</h3>
-        <p data-r>Hoje a Nutrio é uma clínica de nutrição e emagrecimento. Amanhã ela pode reunir psicólogos, médicos do esporte e outros profissionais que cuidam da pessoa por inteiro. Por isso o N é estrutura: um lugar onde diferentes especialidades crescem a partir da mesma raiz, sem a marca precisar ser refeita.</p>
-      </div>
-    </div>
-    <p class="big serif" data-r>A transformação que nasce de dentro.</p>
-  </div>
+<section class="shots" id="dourado" style="padding-top:clamp(40px,6vw,80px)">
+  <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p18.jpg" srcset="hd/p18-m.jpg 2756w, hd/p18.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Hot stamping dourado 1"></div><figcaption><span>01</span>Hot stamping dourado</figcaption></figure>
+
 </section>
 
 <section class="cores" id="cores">
   <div class="wrap">
-    <div class="intro">
-      <div><div class="cap" data-r>Cores</div><h2 class="serif" data-r>A paleta vem da natureza e do cuidado.</h2></div>
-      <div data-r style="--d:120ms">
-        <p><strong style="font-weight:500">Olive</strong> é a cor principal. Um verde profundo e maduro, que traz equilíbrio, saúde e confiança sem cair no verde óbvio e saturado da nutrição comum.</p><br>
-        <p><strong style="font-weight:500">Sand</strong> é a cor que acompanha. Um tom quente e acolhedor, que lembra pele, terra e conforto. É ela que dá à marca o lado humano.</p><br>
-        <p>Em casos pontuais e escolhidos entra o <strong style="font-weight:500">dourado</strong>, aplicado em hot stamping, para elevar a marca a um nível de elegância e exclusividade. Por ser raro, tem impacto.</p>
-      </div>
+    <div class="intro2">
+      <div><div class="cap" data-r>Paleta de cores</div><h2 class="h" data-r>Bordeaux<br>&amp; Champagne</h2></div>
+      <p data-r style="--d:120ms">Luxo clássico, exclusividade e acolhimento. Poucos matizes, baixa intensidade cromática e acabamento refinado. Em casos pontuais e escolhidos, o dourado entra em hot stamping para elevar a marca.</p>
     </div>
-    <div class="swatches"><div class="sw" data-r style="--c:#717552;--t:#F3E6D3"><div class="chip"><b>OLIVE</b></div><p><strong>Olive</strong>HEX #717552<br>RGB 113 117 82<br>CMYK 3 0 30 54<br><em>Cor principal e institucional.</em></p></div><div class="sw" data-r style="--c:#D1B493;--t:#fff"><div class="chip"><b>SAND</b></div><p><strong>Sand</strong>HEX #D1B493<br>RGB 209 180 147<br>CMYK 0 14 30 18<br><em>Cor de apoio e acolhimento.</em></p></div><div class="sw" data-r style="--c:#BF8182;--t:#F3E6D3"><div class="chip"><b>ROSE</b></div><p><strong>Rose</strong>HEX #BF8182<br>RGB 191 129 130<br>CMYK 0 32 32 25<br><em>Acento, detalhes pontuais.</em></p></div><div class="sw" data-r style="--c:#866553;--t:#F3E6D3"><div class="chip"><b>TAUPE</b></div><p><strong>Taupe</strong>HEX #866553<br>RGB 134 101 83<br>CMYK 0 25 38 47<br><em>Contraste, textos e linhas.</em></p></div><div class="sw" data-r style="--c:#F3E6D3;--t:#866553"><div class="chip"><b>IVORY</b></div><p><strong>Ivory</strong>HEX #F3E6D3<br>RGB 243 230 211<br>CMYK 0 5 13 5<br><em>Base, papelaria e respiro.</em></p></div><div class="sw gold" data-r><div class="chip"><b>GOLD</b></div><p><strong>Dourado · uso restrito</strong>HEX #B58653 (referência)<br>RGB 181 134 83<br>CMYK 0 26 54 29<br><em>Hot stamping, só em casos raros e específicos.</em></p></div></div>
-    <div class="prop" data-r><i style="width:40%;background:#717552;color:#F3E6D3">40%</i><i style="width:25%;background:#F3E6D3;color:#866553">25%</i><i style="width:20%;background:#D1B493;color:#fff">20%</i><i style="width:8%;background:#866553;color:#F3E6D3">8%</i><i style="width:5%;background:#BF8182;color:#F3E6D3">5%</i><i style="width:2%;background:linear-gradient(135deg,#E3C59A,#8F5D2F)"></i></div>
+    <div class="swatches"><div class="sw" data-r style="--c:#613D4B;--t:#F2E4D7;--d:0ms"><div class="chip"><b>BORDEAUX</b></div><p><strong>Bordeaux</strong>HEX #613D4B<br>RGB 97 61 75<br>CMYK 0 37 23 62<br><em>Cor institucional</em></p></div><div class="sw" data-r style="--c:#DABBA2;--t:#613D4B;--d:80ms"><div class="chip"><b>CHAMPAGNE</b></div><p><strong>Champagne</strong>HEX #DABBA2<br>RGB 218 187 162<br>CMYK 0 14 26 15<br><em>Base complementar</em></p></div><div class="sw" data-r style="--c:#B9847D;--t:#F2E4D7;--d:160ms"><div class="chip"><b>ROSE</b></div><p><strong>Rose</strong>HEX #B9847D<br>RGB 185 132 125<br>CMYK 0 29 32 27<br><em>Acolhimento</em></p></div><div class="sw" data-r style="--c:#94786F;--t:#F2E4D7;--d:240ms"><div class="chip"><b>TAUPE</b></div><p><strong>Taupe</strong>HEX #94786F<br>RGB 148 120 111<br>CMYK 0 19 25 42<br><em>Texturas e detalhes</em></p></div><div class="sw" data-r style="--c:#F2E4D7;--t:#613D4B;--d:320ms"><div class="chip"><b>IVORY</b></div><p><strong>Ivory</strong>HEX #F2E4D7<br>RGB 242 228 215<br>CMYK 0 6 11 5<br><em>Fundo principal</em></p></div><div class="sw gold" data-r style="--d:400ms"><div class="chip"><b>GOLD</b></div><p><strong>Dourado · uso restrito</strong>HEX #B58653 (referência)<br>RGB 181 134 83<br>CMYK 0 26 54 29<br><em>Hot stamping, só em casos raros e específicos.</em></p></div></div>
+    <div class="proplab" data-r>Proporção de uso</div>
+    <div class="prop" data-r style="margin-top:14px"><i style="width:45%;background:#F2E4D7;color:#613D4B">45%</i><i style="width:30%;background:#613D4B;color:#F2E4D7">30%</i><i style="width:15%;background:#DABBA2;color:#613D4B">15%</i><i style="width:5%;background:#94786F"></i><i style="width:5%;background:#B9847D"></i></div>
+    <p style="font-size:.7rem;margin-top:14px;opacity:.6">Proporções conceituais. Devem variar conforme o suporte. Valores CMYK aproximados, conferir com prova de impressão.</p>
   </div>
 </section>
 
 <section class="tipo" id="tipografia">
   <div class="wrap">
     <div class="cap" data-r>Tipografia</div>
-    <h2 class="serif" data-r>Letras caixa alta, sem serifa.</h2>
-    <img class="tipo-img" data-r src="tipografia.png" alt="Letras originais do nome Nutrio" loading="lazy">
+    <h2 class="h" data-r>Logotipo e fonte de apoio.</h2>
     <div class="cols">
-      <p data-r>O nome é composto em letras caixa alta, sem serifa, com desenho limpo e espaçamento generoso, unissex.</p>
-      <p data-r style="--d:120ms">A leitura é fácil em qualquer distância e a aplicação funciona do bordado no jaleco até a fachada, passando pelo perfil do Instagram. É uma tipografia que respira, firme e ao mesmo tempo leve, como o processo que a Nutrio propõe.</p>
+      <p data-r>O nome da clínica é desenhado em letras caixa alta, sem serifa, com espaçamento generoso e leitura fácil em qualquer distância.</p>
+      <p data-r style="--d:120ms">A fonte de apoio é a Gotham. Geométrica, limpa e versátil, ela acompanha o logotipo em títulos, textos e materiais, do impresso ao digital.</p>
+    </div>
+    <div class="wordbox" data-r><svg class="wordsvg" viewBox="372 340 246 54" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M 375.972656 344.121094 L 382.582031 344.121094 L 411.695312 380.414062 L 411.695312 344.121094 L 413.410156 344.121094 L 413.410156 388.613281 L 410.359375 388.613281 L 377.6875 348.125 L 377.6875 388.613281 L 375.972656 388.613281 Z M 375.972656 344.121094 "/><path d="M 442.328125 389.25 C 436.183594 389.25 431.554688 387.734375 428.441406 384.703125 C 425.324219 381.675781 423.769531 377.152344 423.769531 371.132812 L 423.769531 344.121094 L 430.632812 344.121094 L 430.632812 371.832031 C 430.632812 376.875 431.722656 380.65625 433.90625 383.179688 C 436.089844 385.699219 439.257812 386.960938 443.410156 386.960938 C 452.773438 386.960938 457.457031 381.746094 457.457031 371.324219 L 457.457031 355.570312 L 459.363281 355.570312 L 459.363281 371.261719 C 459.363281 383.253906 453.683594 389.25 442.328125 389.25 "/><path d="M 471.984375 345.835938 L 443.011719 345.835938 L 443.011719 344.121094 L 494.292969 344.121094 L 494.292969 345.835938 L 478.847656 345.835938 L 478.847656 388.613281 L 471.984375 388.613281 Z M 471.984375 345.835938 "/><path d="M 501.667969 344.121094 L 521.117188 344.121094 C 526.878906 344.121094 531.382812 345.242188 534.621094 347.488281 C 537.863281 349.734375 539.484375 352.847656 539.484375 356.832031 C 539.484375 360.179688 538.308594 362.933594 535.957031 365.09375 C 533.605469 367.257812 530.289062 368.632812 526.011719 369.226562 L 538.277344 388.613281 L 530.714844 388.613281 L 518.753906 369.726562 L 518.753906 368.019531 L 521.117188 368.019531 C 524.929688 368.019531 527.746094 367.117188 529.570312 365.316406 C 531.390625 363.515625 532.300781 360.6875 532.300781 356.832031 C 532.300781 352.976562 531.390625 350.148438 529.570312 348.347656 C 527.746094 346.546875 524.929688 345.644531 521.117188 345.644531 L 508.53125 345.644531 L 508.53125 388.613281 L 501.667969 388.613281 Z M 501.667969 344.121094 "/><path d="M 549.207031 344.121094 L 556.074219 344.121094 L 556.074219 388.613281 L 549.207031 388.613281 Z M 549.207031 344.121094 "/><path d="M 589.824219 389.25 C 585.5 389.25 581.402344 388.359375 577.523438 386.578125 C 573.644531 384.800781 570.511719 382.183594 568.117188 378.730469 C 565.722656 375.273438 564.523438 371.175781 564.523438 366.429688 C 564.523438 361.683594 565.722656 357.574219 568.117188 354.097656 C 570.511719 350.625 573.65625 347.984375 577.554688 346.183594 C 581.453125 344.382812 585.5625 343.484375 589.886719 343.484375 C 594.25 343.484375 598.371094 344.382812 602.25 346.183594 C 606.125 347.984375 609.261719 350.625 611.65625 354.097656 C 614.050781 357.574219 615.246094 361.683594 615.246094 366.429688 C 615.246094 371.175781 614.050781 375.273438 611.65625 378.730469 C 609.261719 382.183594 606.117188 384.800781 602.21875 386.578125 C 598.320312 388.359375 594.1875 389.25 589.824219 389.25 Z M 589.886719 387.53125 C 593.402344 387.53125 596.539062 386.632812 599.292969 384.832031 C 602.046875 383.03125 604.199219 380.53125 605.746094 377.332031 C 607.292969 374.132812 608.066406 370.496094 608.066406 366.429688 C 608.066406 362.402344 607.28125 358.769531 605.714844 355.527344 C 604.144531 352.285156 601.972656 349.753906 599.199219 347.933594 C 596.421875 346.109375 593.320312 345.199219 589.886719 345.199219 C 586.453125 345.199219 583.351562 346.109375 580.574219 347.933594 C 577.796875 349.753906 575.625 352.285156 574.058594 355.527344 C 572.492188 358.769531 571.707031 362.402344 571.707031 366.429688 C 571.707031 370.496094 572.480469 374.132812 574.027344 377.332031 C 575.574219 380.53125 577.734375 383.03125 580.511719 384.832031 C 583.285156 386.632812 586.410156 387.53125 589.886719 387.53125 "/></svg></div>
+    <div class="big-aa" data-r>Aa<small>Gotham</small></div>
+  </div>
+</section>
+
+<section class="fam" id="gotham">
+  <div class="wrap">
+    <div class="cap" data-r>Fonte de apoio</div>
+    <h2 class="h" data-r>Família Gotham</h2>
+    <div style="margin-top:50px"><div class="wrow" data-r style="--w:100;--d:0ms"><span class="wn">Thin</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:200;--d:60ms"><span class="wn">Extra Light</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:300;--d:120ms"><span class="wn">Light</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:400;--d:180ms"><span class="wn">Book</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:500;--d:240ms"><span class="wn">Medium</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:700;--d:300ms"><span class="wn">Bold</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:800;--d:360ms"><span class="wn">Black</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div><div class="wrow" data-r style="--w:900;--d:420ms"><span class="wn">Ultra</span><span class="ws">Clínica Nutrio</span><span class="wa">Aa</span></div></div>
+    <div class="gly">
+      <div data-r><span class="cap">Alfabeto</span><p>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz</p></div>
+      <div data-r style="--d:120ms"><span class="cap">Números e símbolos</span><p>0123456789<br>!?@#$%&amp;*()+=/.,:;</p></div>
     </div>
   </div>
 </section>
 
-<section class="attr" id="atributos">
-  <div class="wrap">
-    <div class="cap" data-r>Atributos da marca</div>
-    <h2 class="serif" data-r>O que a marca transmite.</h2>
-    <ul><li data-r style="--d:0ms">Acolhedora</li><li data-r style="--d:90ms">Moderna</li><li data-r style="--d:180ms">Transformadora</li><li data-r style="--d:270ms">Elegante</li><li data-r style="--d:360ms">Minimalista</li><li data-r style="--d:450ms">Natural</li></ul>
-  </div>
-</section>
-
-<section class="full" aria-hidden="true"><img src="hd/p07.jpg" srcset="hd/p07-m.jpg 2756w, hd/p07.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="" decoding="async"></section>
-
-<section class="dark say" id="agora"><p class="serif" data-r>A partir de agora quem fala com você é a sua marca.</p></section>
-
-<section class="shots" id="marca">
-  <div class="wrap"><div class="cap" data-r>O logotipo</div><h2 class="serif" data-r>O símbolo e suas versões.</h2></div>
-  <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p09.jpg" srcset="hd/p09-m.jpg 2756w, hd/p09.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="O símbolo em material"></div><figcaption><span>01</span>O símbolo em material</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p10.jpg" srcset="hd/p10-m.jpg 2756w, hd/p10.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Versão principal"></div><figcaption><span>02</span>Versão principal</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p11.jpg" srcset="hd/p11-m.jpg 2756w, hd/p11.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Fundo Olive"></div><figcaption><span>03</span>Fundo Olive</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p12.jpg" srcset="hd/p12-m.jpg 2756w, hd/p12.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Fundo Sand"></div><figcaption><span>04</span>Fundo Sand</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p13.jpg" srcset="hd/p13-m.jpg 2756w, hd/p13.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Símbolo sobre Olive"></div><figcaption><span>05</span>Símbolo sobre Olive</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p14.jpg" srcset="hd/p14-m.jpg 2756w, hd/p14.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Símbolo sobre Sand"></div><figcaption><span>06</span>Símbolo sobre Sand</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p15.jpg" srcset="hd/p15-m.jpg 2756w, hd/p15.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Símbolo sobre branco"></div><figcaption><span>07</span>Símbolo sobre branco</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p16.jpg" srcset="hd/p16-m.jpg 2756w, hd/p16.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Malha de construção"></div><figcaption><span>08</span>Malha de construção</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p17.jpg" srcset="hd/p17-m.jpg 2756w, hd/p17.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="A folha que nasce"></div><figcaption><span>09</span>A folha que nasce</figcaption></figure>
-
-</section>
-
-<section class="vars" id="variacoes">
-  <div class="wrap"><div class="cap" data-r>Variações da marca</div></div>
-  <img data-r src="variacoes.svg" alt="Variações do logo da Clínica Nutrio">
-</section>
-
 <section class="shots" id="aplicacoes">
-  <div class="wrap"><div class="cap" data-r>Aplicações</div><h2 class="serif" data-r>A marca no mundo real.</h2></div>
+  <div class="wrap"><div class="cap" data-r>Aplicações</div><h2 data-r>A marca no mundo real.</h2></div>
   <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p20.jpg" srcset="hd/p20-m.jpg 2756w, hd/p20.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 1"></div><figcaption><span>01</span>Aplicação</figcaption></figure>
 <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p21.jpg" srcset="hd/p21-m.jpg 2756w, hd/p21.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 2"></div><figcaption><span>02</span>Aplicação</figcaption></figure>
 <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p22.jpg" srcset="hd/p22-m.jpg 2756w, hd/p22.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 3"></div><figcaption><span>03</span>Aplicação</figcaption></figure>
@@ -287,31 +293,18 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p26.jpg" srcset="hd/p26-m.jpg 2756w, hd/p26.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 7"></div><figcaption><span>07</span>Aplicação</figcaption></figure>
 <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p27.jpg" srcset="hd/p27-m.jpg 2756w, hd/p27.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 8"></div><figcaption><span>08</span>Aplicação</figcaption></figure>
 <figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p28.jpg" srcset="hd/p28-m.jpg 2756w, hd/p28.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 9"></div><figcaption><span>09</span>Aplicação</figcaption></figure>
-<figure class="shot raw" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/recepcao.jpg" srcset="hd/recepcao-m.jpg 2756w, hd/recepcao.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Recepção 10"></div><figcaption><span>10</span>Recepção</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p29.jpg" srcset="hd/p29-m.jpg 2756w, hd/p29.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 11"></div><figcaption><span>11</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p30.jpg" srcset="hd/p30-m.jpg 2756w, hd/p30.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 12"></div><figcaption><span>12</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p31.jpg" srcset="hd/p31-m.jpg 2756w, hd/p31.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 13"></div><figcaption><span>13</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p32.jpg" srcset="hd/p32-m.jpg 2756w, hd/p32.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 14"></div><figcaption><span>14</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p33.jpg" srcset="hd/p33-m.jpg 2756w, hd/p33.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 15"></div><figcaption><span>15</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p34.jpg" srcset="hd/p34-m.jpg 2756w, hd/p34.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 16"></div><figcaption><span>16</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p35.jpg" srcset="hd/p35-m.jpg 2756w, hd/p35.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 17"></div><figcaption><span>17</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p36.jpg" srcset="hd/p36-m.jpg 2756w, hd/p36.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 18"></div><figcaption><span>18</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p37.jpg" srcset="hd/p37-m.jpg 2756w, hd/p37.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 19"></div><figcaption><span>19</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p38.jpg" srcset="hd/p38-m.jpg 2756w, hd/p38.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 20"></div><figcaption><span>20</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p39.jpg" srcset="hd/p39-m.jpg 2756w, hd/p39.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 21"></div><figcaption><span>21</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p40.jpg" srcset="hd/p40-m.jpg 2756w, hd/p40.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 22"></div><figcaption><span>22</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p41.jpg" srcset="hd/p41-m.jpg 2756w, hd/p41.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 23"></div><figcaption><span>23</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p42.jpg" srcset="hd/p42-m.jpg 2756w, hd/p42.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 24"></div><figcaption><span>24</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p43.jpg" srcset="hd/p43-m.jpg 2756w, hd/p43.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 25"></div><figcaption><span>25</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p44.jpg" srcset="hd/p44-m.jpg 2756w, hd/p44.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 26"></div><figcaption><span>26</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p45.jpg" srcset="hd/p45-m.jpg 2756w, hd/p45.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 27"></div><figcaption><span>27</span>Aplicação</figcaption></figure>
-<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p46.jpg" srcset="hd/p46-m.jpg 2756w, hd/p46.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 28"></div><figcaption><span>28</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p29.jpg" srcset="hd/p29-m.jpg 2756w, hd/p29.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 10"></div><figcaption><span>10</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p30.jpg" srcset="hd/p30-m.jpg 2756w, hd/p30.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 11"></div><figcaption><span>11</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p31.jpg" srcset="hd/p31-m.jpg 2756w, hd/p31.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 12"></div><figcaption><span>12</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p32.jpg" srcset="hd/p32-m.jpg 2756w, hd/p32.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 13"></div><figcaption><span>13</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p33.jpg" srcset="hd/p33-m.jpg 2756w, hd/p33.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 14"></div><figcaption><span>14</span>Aplicação</figcaption></figure>
+<figure class="shot" data-r><div class="frame"><img loading="lazy" decoding="async" src="hd/p34.jpg" srcset="hd/p34-m.jpg 2756w, hd/p34.jpg 5512w" sizes="(max-width:700px) 100vw, 5512px" alt="Aplicação 15"></div><figcaption><span>15</span>Aplicação</figcaption></figure>
 
 </section>
 
 <section class="end" id="fim">
   <div class="top"><div class="cap">Obrigado</div><img class="ilogo" src="logo-ivancco.png" alt="Ivancco Design"></div>
-  <h2 class="serif" data-r>Aguardo seu feedback para dar continuidade à criação do restante da identidade visual.</h2>
+  <h2 data-r>Aguardo seu feedback para dar continuidade à criação do restante da identidade visual.</h2>
   <div class="row"><span>Ivancco Design</span><span>49 98812 7373</span><a href="https://www.ivancco.com.br" target="_blank" rel="noopener">www.ivancco.com.br</a></div>
 </section>
 
@@ -319,46 +312,44 @@ figcaption span{font:italic 300 1.5rem 'Cormorant Garamond',serif;letter-spacing
 <script>
 (function(){
 var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
-var aud=$('#aud'),snd=$('#snd'),gate=$('#gate'),want=false,fadeT;
+var aud=$('#aud'),snd=$('#snd'),gate=$('#gate'),fadeT,started=false,userMuted=false;
 function fadeTo(v,ms){clearInterval(fadeT);var s=aud.volume,t0=Date.now();fadeT=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/ms);aud.volume=Math.max(0,Math.min(1,s+(v-s)*k));if(k>=1){clearInterval(fadeT);if(v===0)aud.pause()}},40)}
-function play(){aud.volume=0;var p=aud.play();if(p&&p.catch)p.catch(function(){});fadeTo(.55,3000);snd.classList.remove('mute')}
+function play(){aud.volume=0;var p=aud.play();if(p&&p.then){p.then(function(){started=true;fadeTo(.55,3000);snd.classList.remove('mute')}).catch(function(){})}else{fadeTo(.55,3000)}}
 function mute(){fadeTo(0,700);snd.classList.add('mute')}
-function openGate(withSound){document.body.classList.remove('lock');gate.classList.add('out');snd.classList.add('on');if(withSound){want=true;play()}else{snd.classList.add('mute')}}
-$('#start').addEventListener('click',function(){openGate(true);setTimeout(function(){$('#abertura').scrollIntoView({behavior:'auto'})},0)});
-$('#skip').addEventListener('click',function(e){e.preventDefault();openGate(true);setTimeout(function(){$('#conceito').scrollIntoView({behavior:'auto'})},0)});
-snd.addEventListener('click',function(){if(snd.classList.contains('mute')){want=true;play()}else{want=false;mute()}});
+function openGate(){document.body.classList.remove('lock');gate.classList.add('out');snd.classList.add('on');play()}
+$('#start').addEventListener('click',function(){openGate();setTimeout(function(){$('#abertura').scrollIntoView({behavior:'auto'})},0)});
+$('#skip').addEventListener('click',function(e){e.preventDefault();openGate();setTimeout(function(){$('#logo').scrollIntoView({behavior:'auto'})},0)});
+snd.addEventListener('click',function(){if(snd.classList.contains('mute')){userMuted=false;play()}else{userMuted=true;mute()}});
 document.addEventListener('visibilitychange',function(){if(document.hidden){aud.pause()}else if(!snd.classList.contains('mute')&&gate.classList.contains('out')){aud.play().catch(function(){})}});
+function unlock(){if(!started&&!userMuted){var p=aud.play();aud.volume=0;if(p&&p.then)p.then(function(){started=true;fadeTo(.55,3000);snd.classList.remove('mute')}).catch(function(){})}}
+['pointerdown','keydown','touchend','click'].forEach(function(e){addEventListener(e,unlock,true)});
 /* reveal */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
 $$('[data-r]').forEach(function(el){io.observe(el)});
-/* scroll */
-var bar=$('#bar'),pars=$$('[data-par]'),build=$('#conceito'),sym=$('.build-sym'),steps=$$('.steps div'),dots=$$('.dots i');
-$$('.build-sym .gl').forEach(function(l){var x1=+l.getAttribute('x1'),y1=+l.getAttribute('y1'),x2=+l.getAttribute('x2'),y2=+l.getAttribute('y2');l.style.setProperty('--len',Math.hypot(x2-x1,y2-y1).toFixed(1))});
 function cl(v){return v<0?0:v>1?1:v}
+function prog(sec){var r=sec.getBoundingClientRect();return cl(-r.top/(r.height-innerHeight))}
+var bar=$('#bar'),lin=$('#logo'),ic=$('#lg-i'),lts=$$('#lg .lt'),lc=$('#lg-c'),linCap=$('.lin .cap'),
+    build=$('#grade'),g1=$$('#g1 *'),g2=$$('#g2 *'),g3=$$('#g3 *'),g4=$$('#g4 *'),gi=$('#gi'),gsvg=$('#gs'),steps=$$('.steps>div'),dots=$$('.dots i');
+function setDraw(list,v){var off=(1-cl(v)).toFixed(4);list.forEach(function(e){e.style.strokeDashoffset=off})}
 function tick(){
  var h=document.documentElement,sc=h.scrollTop||document.body.scrollTop,max=h.scrollHeight-innerHeight;
  bar.style.width=(max>0?sc/max*100:0)+'%';
- var vh=innerHeight;
- pars.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;var k=(r.top+r.height/2-vh/2)/vh;var ex=im.offsetHeight-im.parentNode.offsetHeight;im.style.transform='translate3d(0,'+(-ex/2+k*-ex*.55).toFixed(1)+'px,0)'});
- var r=build.getBoundingClientRect(),tot=r.height-vh,p=cl(-r.top/tot);
- sym.style.setProperty('--g',cl(p/.2));
- sym.style.setProperty('--c',cl((p-.1)/.2));
- sym.style.setProperty('--n',cl((p-.3)/.15));
- sym.style.setProperty('--l',cl((p-.55)/.2));
- var gr=1-cl((p-.85)/.1)*.85;
- $$('.build-sym .grid',build).forEach(function(g){g.style.opacity=gr});
- var si=p<.28?0:p<.5?1:p<.75?2:3;
- steps.forEach(function(s,i){s.classList.toggle('on',i===si)});dots.forEach(function(d,i){d.classList.toggle('on',i===si)});
+ /* logo surgindo */
+ var p=prog(lin),i=cl(p/.42),e=1-Math.pow(1-i,3);
+ ic.style.opacity=cl(i*2);ic.style.transform='rotate('+(-150*(1-e)).toFixed(1)+'deg) scale('+(.55+.45*e).toFixed(3)+')';
+ lts.forEach(function(l,k){var t=cl((p-.46-k*.045)/.18);l.style.opacity=t;l.style.transform='translateY('+((1-t)*6).toFixed(2)+'px)'});
+ lc.style.opacity=cl((p-.78)/.16);linCap.style.opacity=cl((p-.86)/.12);
+ /* grade */
+ var q=prog(build);
+ setDraw(g1,q/.16);setDraw(g2,(q-.16)/.18);setDraw(g3,(q-.36)/.18);setDraw(g4,(q-.56)/.2);
+ gi.style.opacity=(.22+.78*cl((q-.8)/.14)).toFixed(3);
+ var gop=1-cl((q-.86)/.1)*.55;$$('#gs .gl,#gs .gc').forEach(function(e){e.style.opacity=gop});
+ var si=q<.2?0:q<.4?1:q<.6?2:q<.8?3:4;
+ steps.forEach(function(s,k){s.classList.toggle('on',k===si)});dots.forEach(function(d,k){d.classList.toggle('on',k===si)});
 }
-var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){tick();ticking=false})}},{passive:true});addEventListener('resize',tick);tick();
-var started=false;
-function begin(){if(started||snd.classList.contains('mute')&&started)return;var pr=aud.play();aud.volume=0;if(pr&&pr.then){pr.then(function(){started=true;want=true;fadeTo(.55,3000);snd.classList.remove('mute');['pointerdown','keydown','touchend','click'].forEach(function(e){removeEventListener(e,unlock,true)})}).catch(function(){})}}
-function unlock(){if(!started&&!userMuted)begin()}
-var userMuted=false;
-snd.addEventListener('click',function(){userMuted=snd.classList.contains('mute')?false:true});
-['pointerdown','keydown','touchend','click'].forEach(function(e){addEventListener(e,unlock,true)});
-aud.volume=0;var ap=aud.play();if(ap&&ap.then){ap.then(function(){started=true;want=true;fadeTo(.55,4000);snd.classList.add('on')}).catch(function(){})}
-if(location.hash&&location.hash!=='#'){openGate(true)}
+var tk=false;addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){tick();tk=false})}},{passive:true});addEventListener('resize',tick);tick();
+if(location.hash&&location.hash!=='#'){openGate()}
+aud.volume=0;var ap=aud.play();if(ap&&ap.then){ap.then(function(){started=true;fadeTo(.55,4000);snd.classList.add('on')}).catch(function(){})}
 })();
 </script>
 </body>
